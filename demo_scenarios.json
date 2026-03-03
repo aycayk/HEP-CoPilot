@@ -1,0 +1,31 @@
+[
+    {
+        "id": "scenario_success",
+        "name": "Successful Comparison (CMS vs ATLAS)",
+        "question": "Compare the exclusion limits for T2tt simplified models from CMS and ATLAS at 13 TeV.",
+        "expected_behavior": {
+            "hard_stop": false,
+            "plot_success": true,
+            "steps_present": ["digits_collected", "normalization", "plotting", "complete"]
+        }
+    },
+    {
+        "id": "scenario_topo_mismatch",
+        "name": "Topology Mismatch (Guardrail Test)",
+        "question": "Compare T2tt limits from CMS with T2bW limits from ATLAS.",
+        "expected_behavior": {
+            "hard_stop": true,
+            "plot_success": false,
+            "steps_present": ["normalization", "hard_stop"]
+        }
+    },
+    {
+        "id": "scenario_energy_mismatch",
+        "name": "Energy Mismatch (Hard Stop)",
+        "question": "Compare CMS 8 TeV limits with ATLAS 13 TeV limits for T2tt.",
+        "expected_behavior": {
+             "hard_stop": true,
+             "plot_success": false
+        }
+    }
+]
