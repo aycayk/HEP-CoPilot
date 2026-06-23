@@ -1,0 +1,94 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t34
+#: name: Appendix Figure 15 left
+#: description: Cross section limits for $\tilde{t}$ R-hadrons obtained with the ionization method.
+#: data_file: appendix_figure_15_left.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{\tilde{t}}$ [TeV],Observed cross section upper limits (pb) for Ionization method for supersymmetric top R-hadron models.
+1.0,0.0004607
+1.2,0.00045836
+1.4,0.00046272
+1.6,0.0004826
+1.8,0.00050016
+2.0,0.00050542
+2.2,0.00050127
+2.4,0.00051559
+2.6,0.00045034
+2.6,n/a
+2.6,n/a
+2.6,n/a
+2.4,n/a
+2.2,n/a
+2.0,n/a
+1.8,n/a
+1.6,n/a
+1.4,n/a
+1.2,n/a
+1.0,n/a
+
+$\mathrm{mass}_{\tilde{t}}$ [TeV],Median expected cross section upper limits (pb) for Ionization method for supersymmetric top R-hadron models.
+1.0,0.00040732
+1.2,0.00039824
+1.4,0.00040134
+1.6,0.0004227
+1.8,0.00044441
+2.0,0.00043912
+2.2,0.00045987
+2.4,0.00044519
+2.6,0.00039654
+2.6,n/a
+2.6,n/a
+2.6,n/a
+2.4,n/a
+2.2,n/a
+2.0,n/a
+1.8,n/a
+1.6,n/a
+1.4,n/a
+1.2,n/a
+1.0,n/a
+
+$\mathrm{mass}_{\tilde{t}}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Ionization method for supersymmetric top R-hadron models.
+1.0,0.00055908
+1.2,0.00051573
+1.4,0.00054153
+1.6,0.00057144
+1.8,0.00059282
+2.0,0.00059282
+2.2,0.00060957
+2.4,0.0005827
+2.6,0.00055094
+2.6,0.00055094
+2.6,0.00038036
+2.6,0.00038036
+2.4,0.00041695
+2.2,0.00042214
+2.0,0.00042048
+1.8,0.00042922
+1.6,0.00040354
+1.4,0.00037553
+1.2,0.00037751
+1.0,0.00039866
+
+$\mathrm{mass}_{\tilde{t}}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Ionization method for supersymmetric top R-hadron models.
+1.0,0.00078119
+1.2,0.00074971
+1.4,0.00074802
+1.6,0.00082046
+1.8,0.0008633
+2.0,0.00084378
+2.2,0.00086457
+2.4,0.00085714
+2.6,0.00080117
+2.6,0.00080117
+2.6,0.00036771
+2.6,0.00036771
+2.4,0.00041627
+2.2,0.00042145
+2.0,0.00041676
+1.8,0.00041131
+1.6,0.00038896
+1.4,0.00036811
+1.2,0.00036884
+1.0,0.00038405
+

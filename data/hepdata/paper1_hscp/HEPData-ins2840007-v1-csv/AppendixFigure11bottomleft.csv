@@ -1,0 +1,42 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t21
+#: name: Appendix Figure 11 bottom left
+#: description: Trigger efficiency for the $\tilde{g}$  signals as a function of $\beta$ for $0.9<\text{abs(}\eta\text{)}<1.2$. The up and down variations are conservatively estimated assuming a delay of 1.5 ns in the muon chambers (equivalent to the time resolution of the chambers) and are used to evaluate the signal systematic uncertainties.
+#: data_file: appendix_figure_11_bottom_left.yaml
+#: keyword observables: 
+#: keyword phrases: SUSY | Supersymmetry
+$\beta$ [a.u.],$\beta$ [a.u.] LOW,$\beta$ [a.u.] HIGH,nominal trigger efficiency
+0.05,0.0,0.1,0.0
+0.15000000000000002,0.1,0.2,0.0
+0.25,0.2,0.3,0.0
+0.35,0.3,0.4,0.0
+0.45,0.4,0.5,0.0
+0.55,0.5,0.6,0.00011241
+0.6499999999999999,0.6,0.7,0.042732
+0.75,0.7,0.8,0.28664
+0.8500000000000001,0.8,0.9,0.43453
+0.95,0.9,1.0,0.43544
+
+$\beta$ [a.u.],$\beta$ [a.u.] LOW,$\beta$ [a.u.] HIGH,$\beta$ up trigger efficiency
+0.05,0.0,0.1,0.0
+0.15000000000000002,0.1,0.2,0.0
+0.25,0.2,0.3,0.0
+0.35,0.3,0.4,0.0
+0.45,0.4,0.5,0.0
+0.55,0.5,0.6,0.00025122
+0.6499999999999999,0.6,0.7,0.091435
+0.75,0.7,0.8,0.35429
+0.8500000000000001,0.8,0.9,0.44579
+0.95,0.9,1.0,0.38949
+
+$\beta$ [a.u.],$\beta$ [a.u.] LOW,$\beta$ [a.u.] HIGH,$\beta$ down trigger efficiency
+0.05,0.0,0.1,0.0
+0.15000000000000002,0.1,0.2,0.0
+0.25,0.2,0.3,0.0
+0.35,0.3,0.4,0.0
+0.45,0.4,0.5,0.0
+0.55,0.5,0.6,0.0
+0.6499999999999999,0.6,0.7,0.015963
+0.75,0.7,0.8,0.2011
+0.8500000000000001,0.8,0.9,0.41307
+0.95,0.9,1.0,0.46041
+

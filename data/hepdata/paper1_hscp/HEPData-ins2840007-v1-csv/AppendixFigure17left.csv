@@ -1,0 +1,86 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t38
+#: name: Appendix Figure 17 left
+#: description: Cross section limits for $\tilde{\tau}$ production within the GMSB SPS7 modelobtained with the ionization method.
+#: data_file: appendix_figure_17_left.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],Observed cross section upper limits (pb) for Ionization method for GMSB SPS7 supersymmetric tau models.
+0.247,0.00063593
+0.308,0.00027036
+0.432,0.00014557
+0.557,0.00011072
+0.651,9.2432e-05
+0.745,8.8517e-05
+0.871,8.2244e-05
+1.029,7.3082e-05
+1.029,n/a
+1.029,n/a
+1.029,n/a
+0.871,n/a
+0.745,n/a
+0.651,n/a
+0.557,n/a
+0.432,n/a
+0.308,n/a
+0.247,n/a
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],Median expected cross section upper limits (pb) for Ionization method for GMSB SPS7 supersymmetric tau models.
+0.247,0.00053588
+0.308,0.00023661
+0.432,0.00012257
+0.557,9.1384e-05
+0.651,8.3756e-05
+0.745,7.7625e-05
+0.871,7.2997e-05
+1.029,6.9452e-05
+1.029,n/a
+1.029,n/a
+1.029,n/a
+0.871,n/a
+0.745,n/a
+0.651,n/a
+0.557,n/a
+0.432,n/a
+0.308,n/a
+0.247,n/a
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Ionization method for GMSB SPS7 supersymmetric tau models.
+0.247,0.00073893
+0.308,0.00032191
+0.432,0.00016451
+0.557,0.00012738
+0.651,0.00011079
+0.745,0.00010393
+0.871,9.8234e-05
+1.029,9.3191e-05
+1.029,9.3191e-05
+1.029,6.6039e-05
+1.029,6.6039e-05
+0.871,6.9323e-05
+0.745,7.4245e-05
+0.651,7.9186e-05
+0.557,8.8004e-05
+0.432,0.00011093
+0.308,0.00022876
+0.247,0.00052739
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Ionization method for GMSB SPS7 supersymmetric tau models.
+0.247,0.0010256
+0.308,0.0004859
+0.432,0.00023684
+0.557,0.00017549
+0.651,0.00015736
+0.745,0.00014748
+0.871,0.00013641
+1.029,0.00012948
+1.029,0.00012948
+1.029,6.4011e-05
+1.029,6.4011e-05
+0.871,6.8642e-05
+0.745,7.1967e-05
+0.651,7.8575e-05
+0.557,8.575e-05
+0.432,0.00010897
+0.308,0.00022569
+0.247,0.00051102
+

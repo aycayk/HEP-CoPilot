@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "HEP-CoPilot"
+message: "If you use HEP-CoPilot, please cite the associated manuscript."
+type: software
+authors:
+  - family-names: "Yerlikaya"
+    given-names: "Ayca"
+abstract: "Research prototype for retrieval-augmented, multi-agent analysis of published high-energy physics searches."
+repository-code: "https://github.com/aycayk/HEP-CoPilot"
+license: MIT

@@ -44,7 +44,7 @@ class Config:
         if os.getenv('DB_PORT'):
             cls._config['database']['port'] = int(os.getenv('DB_PORT'))
         if os.getenv('DB_NAME'):
-            cls._config['database']['database'] = os.getenv('DB_NAME')
+            cls._config['database']['name'] = os.getenv('DB_NAME')
         if os.getenv('DB_USER'):
             cls._config['database']['user'] = os.getenv('DB_USER')
         if os.getenv('DB_PASSWORD'):
@@ -54,12 +54,6 @@ class Config:
         if os.getenv('EMBEDDING_MODEL'):
             cls._config['embeddings']['model_name'] = os.getenv('EMBEDDING_MODEL')
         
-        # Elasticsearch
-        if os.getenv('ES_ENABLED'):
-            cls._config['logging']['elasticsearch']['enabled'] = os.getenv('ES_ENABLED').lower() == 'true'
-        if os.getenv('ES_HOST'):
-            cls._config['logging']['elasticsearch']['host'] = os.getenv('ES_HOST')
-    
     @classmethod
     def get(cls, *keys: str, default: Any = None) -> Any:
         """
@@ -87,7 +81,9 @@ class Config:
     # Convenience properties
     @property
     def db_params(self) -> Dict[str, Any]:
-        return self.get('database')
+        params = dict(self.get('database') or {})
+        params.setdefault('database', params.get('name', 'hep_copilot'))
+        return params
     
     @property
     def embedding_model_name(self) -> str:

@@ -1,0 +1,38 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t10
+#: name: Figure 7 left
+#: description: Cross section limits for DY-produced tau prime models (single and multicharged) for both background prediction methods.
+#: data_file: figure_7_left.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: 
+$\mathrm{mass}_{\tau'}$ [TeV],Observed cross section upper limits (pb) for Mass method for $|Q| = 1e$ $\tau'$.
+0.8,0.00011017
+1.0,7.5565e-05
+1.4,7.4754e-05
+1.8,7.016e-05
+2.2,6.7576e-05
+2.6,6.9527e-05
+
+$\mathrm{mass}_{\tau'}$ [TeV],Observed cross section upper limits (pb) for Ionization method for $|Q| = 1e$ $\tau'$.
+0.8,0.00015244
+1.0,0.00014504
+1.4,0.00014702
+1.8,0.00014739
+2.2,0.00015363
+2.6,0.00017682
+
+$\mathrm{mass}_{\tau'}$ [TeV],Observed cross section upper limits (pb) for Mass method for $|Q| = 2e$ $\tau'$.
+0.8,n/a
+1.0,6.9751e-05
+1.4,7.2547e-05
+1.8,6.7628e-05
+2.2,6.7195e-05
+2.6,6.807e-05
+
+$\mathrm{mass}_{\tau'}$ [TeV],"Observed cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $	au'$.,$\mathrm{mass}_{	au'}$"
+0.8,n/a
+1.0,0.0001132
+1.4,0.0001146
+1.8,0.00012767
+2.2,0.00014783
+2.6,0.00020107
+

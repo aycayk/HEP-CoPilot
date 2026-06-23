@@ -1,0 +1,96 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t59
+#: name: Efficiency zprimetau2e1000GeV
+#: description: Selection efficiency for $Z'$ going to $\tau'$ (mass 1 TeV) with charge $|Q| = 2e$.
+#: data_file: efficiency_zprimetau2e1000gev.yaml
+#: keyword observables: N
+#: keyword phrases: 
+$m_{Z}$ when $m_{tau2e}=1$TeV  , 3000 
+All tracks , 1.0 
+Trigger , 0.880 
+\( p_{T} \) , 0.880 
+\eta , 0.793 
+\( N_{\text{no-L1 pixel hits}} \) , 0.777 
+\( f_{\text{valid/all hits}} \) , 0.777 
+\( N_{\text{dEdx hits}} \) , 0.776 
+HighPurity , 0.776 
+$\chi^{2} / N_{\text{dof}}$ , 0.776 
+\( d_{z} \) , 0.776 
+\( d_{xy} \) , 0.775 
+MiniRelIsoAll , 0.774 
+MiniRelTkIso , 0.774 
+E/p , 0.774 
+\#\(\sigma_{p_{T}} / p_{T}^{2}\) , 0.767 
+\( F_{i} \) , 0.764 
+
+$m_{Z}$ when $m_{tau2e}=1$TeV  , 4000 
+All tracks , 1.0 
+Trigger , 0.952 
+\( p_{T} \) , 0.952 
+\eta , 0.840 
+\( N_{\text{no-L1 pixel hits}} \) , 0.824 
+\( f_{\text{valid/all hits}} \) , 0.824 
+\( N_{\text{dEdx hits}} \) , 0.823 
+HighPurity , 0.823 
+$\chi^{2} / N_{\text{dof}}$ , 0.823 
+\( d_{z} \) , 0.823 
+\( d_{xy} \) , 0.823 
+MiniRelIsoAll , 0.822 
+MiniRelTkIso , 0.822 
+E/p , 0.822 
+\#\(\sigma_{p_{T}} / p_{T}^{2}\) , 0.818 
+\( F_{i} \) , 0.815 
+
+$m_{Z}$ when $m_{tau2e}=1$TeV  , 5000 
+All tracks , 1.0 
+Trigger , 0.970 
+\( p_{T} \) , 0.970 
+\eta , 0.818 
+\( N_{\text{no-L1 pixel hits}} \) , 0.806 
+\( f_{\text{valid/all hits}} \) , 0.806 
+\( N_{\text{dEdx hits}} \) , 0.805 
+HighPurity , 0.805 
+$\chi^{2} / N_{\text{dof}}$ , 0.805 
+\( d_{z} \) , 0.805 
+\( d_{xy} \) , 0.805 
+MiniRelIsoAll , 0.804 
+MiniRelTkIso , 0.804 
+E/p , 0.804 
+\#\(\sigma_{p_{T}} / p_{T}^{2}\) , 0.801 
+\( F_{i} \) , 0.798 
+
+$m_{Z}$ when $m_{tau2e}=1$TeV  , 6000 
+All tracks , 1.0 
+Trigger , 0.963 
+\( p_{T} \) , 0.963 
+\eta , 0.784 
+\( N_{\text{no-L1 pixel hits}} \) , 0.774 
+\( f_{\text{valid/all hits}} \) , 0.774 
+\( N_{\text{dEdx hits}} \) , 0.773 
+HighPurity , 0.773 
+$\chi^{2} / N_{\text{dof}}$ , 0.773 
+\( d_{z} \) , 0.773 
+\( d_{xy} \) , 0.773 
+MiniRelIsoAll , 0.773 
+MiniRelTkIso , 0.773 
+E/p , 0.773 
+\#\(\sigma_{p_{T}} / p_{T}^{2}\) , 0.769 
+\( F_{i} \) , 0.767 
+
+$m_{Z}$ when $m_{tau2e}=1$TeV  , 7000 
+All tracks , 1.0 
+Trigger , 0.948 
+\( p_{T} \) , 0.948 
+\eta , 0.748 
+\( N_{\text{no-L1 pixel hits}} \) , 0.740 
+\( f_{\text{valid/all hits}} \) , 0.740 
+\( N_{\text{dEdx hits}} \) , 0.739 
+HighPurity , 0.739 
+$\chi^{2} / N_{\text{dof}}$ , 0.739 
+\( d_{z} \) , 0.739 
+\( d_{xy} \) , 0.739 
+MiniRelIsoAll , 0.739 
+MiniRelTkIso , 0.738 
+E/p , 0.738 
+\#\(\sigma_{p_{T}} / p_{T}^{2}\) , 0.735 
+\( F_{i} \) , 0.733 
+

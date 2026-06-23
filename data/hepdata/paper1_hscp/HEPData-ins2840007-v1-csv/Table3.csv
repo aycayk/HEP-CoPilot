@@ -1,0 +1,54 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t15
+#: name: Table 3
+#: description: Expected and observed mass limits obtained using 2017-2018 data for various HSCP candidate models,for the two background estimate methods.
+#: data_file: table_3.yaml
+#: keyword observables: 
+#: keyword phrases: GLUINO | STAU | ZPRIME | MULTICHARGED
+     Model , Ionization method Exp.(TeV) 
+     $\tilde{g}$ , 2.06 $\pm$ 0.06 
+     $\tilde{t}$ , 1.43 $\pm$ 0.05 
+     GMSB SPS7 $\tilde{\tau}$ , 0.86 $\pm$ 0.07 
+     pair-prod. $\tilde{\tau}_{\text{R}}$ , 0.53 $\pm$ 0.03 
+     pair-prod. $\tilde{\tau}_{\text{L}}$ , 0.66 $\pm$ 0.04 
+     pair-prod. $\tilde{\tau}_{\text{LR}}$ , 0.71 $\pm$ 0.04 
+     $\tau'$ ($Q=1e$) , 1.05 $\pm$ 0.05 
+     $\tau'$ ($Q=2e$) , 1.35 $\pm$ 0.05 
+     $Z'_{\psi} \to \tau'\tau'$ , 3.99 $\pm$ 0.21 
+     $Z'_{\text{SSM}} \to \tau'\tau'$ , 4.53 $\pm$ 0.23 
+
+     Model , Ionization method Obs.(TeV)
+     $\tilde{g}$ , 2.06  
+     $\tilde{t}$ , 1.40  
+     GMSB SPS7 $\tilde{\tau}$ , 0.85  
+     pair-prod. $\tilde{\tau}_{\text{R}}$ , 0.52  
+     pair-prod. $\tilde{\tau}_{\text{L}}$ , 0.64  
+     pair-prod. $\tilde{\tau}_{\text{LR}}$ , 0.69  
+     $\tau'$ ($Q=1e$) , 1.02  
+     $\tau'$ ($Q=2e$) , 1.32  
+     $Z'_{\psi} \to \tau'\tau'$ , 3.95  
+     $Z'_{\text{SSM}} \to \tau'\tau'$ , 4.38  
+
+     Model , Mass method Exp.(TeV) 
+     $\tilde{g}$ , 2.08 $\pm$ 0.02  
+     $\tilde{t}$ , 1.47 $\pm$ 0.02  
+     GMSB SPS7 $\tilde{\tau}$ , 0.87 $\pm$ 0.05  
+     pair-prod. $\tilde{\tau}_{\text{R}}$ , 0.50 $\pm$ 0.07  
+     pair-prod. $\tilde{\tau}_{\text{L}}$ , 0.67 $\pm$ 0.06  
+     pair-prod. $\tilde{\tau}_{\text{LR}}$ , 0.75 $\pm$ 0.08  
+     $\tau'$ ($Q=1e$) , 1.14 $\pm$ 0.03  
+     $\tau'$ ($Q=2e$) , 1.41 $\pm$ 0.02  
+     $Z'_{\psi} \to \tau'\tau'$ , 4.03 $\pm$ 0.01 
+     $Z'_{\text{SSM}} \to \tau'\tau'$ , 4.56 $\pm$ 0.01 
+
+     Model , Mass method Obs.(TeV)
+     $\tilde{g}$ , 2.08  
+     $\tilde{t}$ , 1.47  
+     GMSB SPS7 $\tilde{\tau}$ , 0.85  
+     pair-prod. $\tilde{\tau}_{\text{R}}$ , 0.51  
+     pair-prod. $\tilde{\tau}_{\text{L}}$ , 0.61  
+     pair-prod. $\tilde{\tau}_{\text{LR}}$ , 0.64  
+     $\tau'$ ($Q=1e$) , 1.14  
+     $\tau'$ ($Q=2e$) , 1.41  
+     $Z'_{\psi} \to \tau'\tau'$ , 4.03  
+     $Z'_{\text{SSM}} \to \tau'\tau'$ , 4.57  
+

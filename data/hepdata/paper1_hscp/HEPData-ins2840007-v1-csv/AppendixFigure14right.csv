@@ -1,0 +1,86 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t33
+#: name: Appendix Figure 14 right
+#: description: Cross section limits for $\tilde{g}$ R-hadrons obtained with the mass  method.
+#: data_file: appendix_figure_14_right.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{\tilde{g}}$ [TeV],Observed cross section upper limits (pb) for Mass method for gluino R-hadron models.
+1.0,0.00034599
+1.4,0.00043043
+1.6,0.00049703
+1.8,0.00053713
+2.0,0.0006273
+2.2,0.00074158
+2.4,0.0008099
+2.6,0.00085929
+2.6,n/a
+2.6,n/a
+2.6,n/a
+2.4,n/a
+2.2,n/a
+2.0,n/a
+1.8,n/a
+1.6,n/a
+1.4,n/a
+1.0,n/a
+
+$\mathrm{mass}_{\tilde{g}}$ [TeV],Median expected cross section upper limits (pb) for Mass method for gluino R-hadron models.
+1.0,0.00036531
+1.4,0.00043926
+1.6,0.00049597
+1.8,0.00054939
+2.0,0.00063397
+2.2,0.00075562
+2.4,0.00080744
+2.6,0.00087799
+2.6,n/a
+2.6,n/a
+2.6,n/a
+2.4,n/a
+2.2,n/a
+2.0,n/a
+1.8,n/a
+1.6,n/a
+1.4,n/a
+1.0,n/a
+
+$\mathrm{mass}_{\tilde{g}}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Mass method for gluino R-hadron models.
+1.0,0.00044756
+1.4,0.00049794
+1.6,0.00056895
+1.8,0.00063331
+2.0,0.00072471
+2.2,0.00087167
+2.4,0.00093015
+2.6,0.0010216
+2.6,0.0010216
+2.6,0.00072317
+2.6,0.00072317
+2.4,0.00067177
+2.2,0.00063693
+2.0,0.00054092
+1.8,0.00047007
+1.6,0.00042895
+1.4,0.00038637
+1.0,0.00031259
+
+$\mathrm{mass}_{\tilde{g}}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Mass method for gluino R-hadron models.
+1.0,0.00068127
+1.4,0.00061776
+1.6,0.00063298
+1.8,0.00070022
+2.0,0.00079303
+2.2,0.00096322
+2.4,0.0010264
+2.6,0.001147
+2.6,0.001147
+2.6,0.00061889
+2.6,0.00061889
+2.4,0.00058862
+2.2,0.00054847
+2.0,0.00045589
+1.8,0.00040685
+1.6,0.0003685
+1.4,0.00033569
+1.0,0.00027296
+

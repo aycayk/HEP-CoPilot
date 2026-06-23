@@ -1,0 +1,176 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t16
+#: name: Appendix Figure 9
+#: description: Mass windows used in the mass method as a function of the signal target mass for the signal samples assuming a charge of $1e$ and $2e$, as appropriate to the signal model.
+#: data_file: appendix_figure_9.yaml
+#: keyword observables: 
+#: keyword phrases: SUSY | Supersymmetry
+Name of sample,mass hypothesis (GeV)
+Gluino800,800
+Gluino1000,1000
+Gluino1400,1400
+Gluino1600,1600
+Gluino1800,1800
+Gluino2000,2000
+Gluino2200,2200
+Gluino2400,2400
+Gluino2600,2600
+Stop800,800
+Stop1000,1000
+Stop1200,1200
+Stop1400,1400
+Stop1600,1600
+Stop1800,1800
+Stop2000,2000
+Stop2200,2200
+Stop2400,2400
+Stop2600,2600
+pairStau308,308
+pairStau432,432
+pairStau557,557
+pairStau651,651
+pairStau745,745
+pairStau871,871
+pairStau1029,1029
+gmsbStau200,200
+gmsbStau247,247
+gmsbStau308,308
+gmsbStau432,432
+gmsbStau557,557
+gmsbStau651,651
+gmsbStau745,745
+gmsbStau871,871
+gmsbStau1029,1029
+DYcharge1e_400,400
+DYcharge1e_800,800
+DYcharge1e_1000,1000
+DYcharge1e_1400,1400
+DYcharge1e_1800,1800
+DYcharge1e_2200,2200
+DYcharge1e_2600,2600
+DYcharge2e_400,400
+DYcharge2e_500,500
+DYcharge2e_1000,1000
+DYcharge2e_1400,1400
+DYcharge2e_1800,1800
+DYcharge2e_2200,2200
+DYcharge2e_2600,2600
+tauPrime2e-200-ZPrime-3000,3000
+tauPrime2e-200-ZPrime-4000,4000
+tauPrime2e-200-ZPrime-5000,5000
+tauPrime2e-200-ZPrime-6000,6000
+tauPrime2e-600-ZPrime-3000,3000
+tauPrime2e-600-ZPrime-4000,4000
+tauPrime2e-600-ZPrime-5000,5000
+tauPrime2e-600-ZPrime-6000,6000
+tauPrime2e-600-ZPrime-7000,7000
+tauPrime2e-1000-ZPrime-3000,3000
+tauPrime2e-1000-ZPrime-4000,4000
+tauPrime2e-1000-ZPrime-5000,5000
+tauPrime2e-1000-ZPrime-6000,6000
+tauPrime2e-1000-ZPrime-7000,7000
+tauPrime2e-200-ZPrime-7000,7000
+tauPrime2e-400-ZPrime-3000,3000
+tauPrime2e-400-ZPrime-4000,4000
+tauPrime2e-400-ZPrime-5000,5000
+tauPrime2e-400-ZPrime-6000,6000
+tauPrime2e-400-ZPrime-7000,7000
+tauPrime2e-800-ZPrime-4000,4000
+tauPrime2e-800-ZPrime-5000,5000
+tauPrime2e-800-ZPrime-6000,6000
+tauPrime2e-800-ZPrime-7000,7000
+tauPrime2e-1200-ZPrime-3000,3000
+tauPrime2e-1200-ZPrime-4000,4000
+tauPrime2e-1200-ZPrime-5000,5000
+tauPrime2e-1200-ZPrime-6000,6000
+tauPrime2e-1200-ZPrime-7000,7000
+tauPrime2e-1400-ZPrime-3000,3000
+tauPrime2e-1400-ZPrime-4000,4000
+tauPrime2e-1400-ZPrime-5000,5000
+tauPrime2e-1400-ZPrime-6000,6000
+tauPrime2e-1400-ZPrime-7000,7000
+
+Name of sample,mass window (GeV)
+Gluino800,610 - 1090 
+Gluino1000,760 - 1360 
+Gluino1400,1030 - 1990 
+Gluino1600,1170 - 2300 
+Gluino1800,1270 - 2650 
+Gluino2000,1410 - 2900 
+Gluino2200,1540 - 3170 
+Gluino2400,1660 - 3410 
+Gluino2600,1760 - 3530 
+Stop800,630 - 1020 
+Stop1000,790 - 1300 
+Stop1200,920 - 1630 
+Stop1400,1040 - 1970 
+Stop1600,1170 - 2300 
+Stop1800,1310 - 2640 
+Stop2000,1440 - 2940 
+Stop2200,1570 - 3230 
+Stop2400,1710 - 3440 
+Stop2600,1820 - 3620 
+pairStau308,260 - 350 
+pairStau432,360 - 500 
+pairStau557,460 - 660 
+pairStau651,540 - 780 
+pairStau745,610 - 910 
+pairStau871,700 - 1090 
+pairStau1029,820 - 1320 
+gmsbStau200,170 - 220 
+gmsbStau247,200 - 270 
+gmsbStau308,250 - 340 
+gmsbStau432,340 - 490 
+gmsbStau557,440 - 640 
+gmsbStau651,500 - 770 
+gmsbStau745,570 - 890 
+gmsbStau871,650 - 1060 
+gmsbStau1029,760 - 1290 
+DYcharge1e_400,330 - 460 
+DYcharge1e_800,640 - 970 
+DYcharge1e_1000,780 - 1260 
+DYcharge1e_1400,1050 - 1900 
+DYcharge1e_1800,1300 - 2590 
+DYcharge1e_2200,1560 - 3170 
+DYcharge1e_2600,1800 - 3590 
+DYcharge2e_400,340 - 940 
+DYcharge2e_500,420 - 1090 
+DYcharge2e_1000,750 - 1790 
+DYcharge2e_1400,1010 - 2320 
+DYcharge2e_1800,1290 - 2890 
+DYcharge2e_2200,1570 - 3420 
+DYcharge2e_2600,1850 - 3830 
+tauPrime2e-200-ZPrime-3000,850 - 1950 
+tauPrime2e-200-ZPrime-4000,1080 - 2670 
+tauPrime2e-200-ZPrime-5000,1210 - 3370 
+tauPrime2e-200-ZPrime-6000,1070 - 3940 
+tauPrime2e-600-ZPrime-3000,890 - 1830 
+tauPrime2e-600-ZPrime-4000,1150 - 2530 
+tauPrime2e-600-ZPrime-5000,1390 - 3200 
+tauPrime2e-600-ZPrime-6000,1500 - 3760 
+tauPrime2e-600-ZPrime-7000,1280 - 4140 
+tauPrime2e-1000-ZPrime-3000,950 - 1690 
+tauPrime2e-1000-ZPrime-4000,1210 - 2410 
+tauPrime2e-1000-ZPrime-5000,1480 - 3080 
+tauPrime2e-1000-ZPrime-6000,1710 - 3610 
+tauPrime2e-1000-ZPrime-7000,1760 - 4000
+tauPrime2e-200-ZPrime-7000,570 - 4050 
+tauPrime2e-400-ZPrime-3000,860 - 1890 
+tauPrime2e-400-ZPrime-4000,1120 - 2600 
+tauPrime2e-400-ZPrime-5000,1320 - 3270 
+tauPrime2e-400-ZPrime-6000,1330 - 3840 
+tauPrime2e-400-ZPrime-7000,940 - 4150 
+tauPrime2e-800-ZPrime-4000,1180 - 2460 
+tauPrime2e-800-ZPrime-5000,1440 - 3140 
+tauPrime2e-800-ZPrime-6000,1630 - 3670 
+tauPrime2e-800-ZPrime-7000,1570 - 4080 
+tauPrime2e-1200-ZPrime-3000,870 - 1640 
+tauPrime2e-1200-ZPrime-4000,1240 - 2330 
+tauPrime2e-1200-ZPrime-5000,1500 - 3010 
+tauPrime2e-1200-ZPrime-6000,1760 - 3560 
+tauPrime2e-1200-ZPrime-7000,1910 - 3960 
+tauPrime2e-1400-ZPrime-3000,410 - 1440 
+tauPrime2e-1400-ZPrime-4000,1240 - 2270 
+tauPrime2e-1400-ZPrime-5000,1530 - 2960 
+tauPrime2e-1400-ZPrime-6000,1790 - 3520 
+tauPrime2e-1400-ZPrime-7000,1990 - 3910 
+

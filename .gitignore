@@ -1,11 +1,13 @@
 # Python
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
 *.py[cod]
 *$py.class
 *.so
 .Python
 build/
-develop-eggs/
 dist/
 downloads/
 eggs/
@@ -20,51 +22,65 @@ wheels/
 .installed.cfg
 *.egg
 
-# Virtual Environments
+# Local environments and secrets
+.env
+.env.*
+!.env.example
 venv/
 ENV/
 env/
-.venv
+.venv/
 
-# IDEs
+# Tool caches
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.faiss_cache/
+.vision_cache/
+.embedding_cache/
+.ipynb_checkpoints/
+data_/
+
+# Databases and local service volumes
+*.db
+*.sqlite
+*.sqlite3
+.local_pgdata/
+postgres-data/
+elasticsearch-data/
+pgdata/
+
+# Logs and generated outputs
+logs/
+outputs/
+*.log
+debug_*.json
+*_debug.json
+*.html
+
+# LaTeX build products
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# OS and editor files
+.DS_Store
+__MACOSX/
+Thumbs.db
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
-
-# Environment Variables
-.env
-.env.local
-
-# Database
-*.db
-*.sqlite
-*.sqlite3
-
-# Logs
-logs/
-*.log
-
-# Jupyter Notebooks
-.ipynb_checkpoints/
-*.ipynb
-
-# Cache
-.cache/
-*.cache
-.faiss_cache/
-.vision_cache/
-.pytest_cache/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Project Specific
-.local_pgdata/
-data_/
-outputs/plots/
-outputs/qa_tests/
-outputs/**/*.html
 *.code-workspace

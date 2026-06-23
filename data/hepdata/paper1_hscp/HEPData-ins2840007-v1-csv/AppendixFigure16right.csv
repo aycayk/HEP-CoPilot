@@ -1,0 +1,78 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t37
+#: name: Appendix Figure 16 right
+#: description: Cross section limits for $\tilde{\tau}$ obtained with the mass  method.
+#: data_file: appendix_figure_16_right.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],Observed cross section upper limits (pb) for Mass method for direct pair production supersymmetric tau models.
+0.308,0.0011409
+0.432,0.0002058
+0.557,0.00015886
+0.651,0.00021287
+0.745,9.6597e-05
+0.871,6.6865e-05
+1.029,6.3903e-05
+1.029,n/a
+1.029,n/a
+1.029,n/a
+0.871,n/a
+0.745,n/a
+0.651,n/a
+0.557,n/a
+0.432,n/a
+0.308,n/a
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],Median expected cross section upper limits (pb) for Mass method for direct pair production supersymmetric tau models.
+0.308,0.0010091
+0.432,0.00025751
+0.557,0.00014638
+0.651,0.00011915
+0.745,8.4265e-05
+0.871,7.003e-05
+1.029,6.5519e-05
+1.029,n/a
+1.029,n/a
+1.029,n/a
+0.871,n/a
+0.745,n/a
+0.651,n/a
+0.557,n/a
+0.432,n/a
+0.308,n/a
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Mass method for direct pair production supersymmetric tau models.
+0.308,0.0014487
+0.432,0.00036955
+0.557,0.00021136
+0.651,0.00016705
+0.745,0.00012032
+0.871,9.4074e-05
+1.029,7.4453e-05
+1.029,7.4453e-05
+1.029,5.9465e-05
+1.029,5.9465e-05
+0.871,6.188e-05
+0.745,7.4427e-05
+0.651,9.6586e-05
+0.557,0.00011146
+0.432,0.00018522
+0.308,0.00073539
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Mass method for direct pair production supersymmetric tau models.
+0.308,0.0020367
+0.432,0.00051763
+0.557,0.00030145
+0.651,0.00023996
+0.745,0.00017467
+0.871,0.00013164
+1.029,0.00011443
+1.029,0.00011443
+1.029,5.1924e-05
+1.029,5.1924e-05
+0.871,5.4806e-05
+0.745,6.5992e-05
+0.651,9.257e-05
+0.557,9.4606e-05
+0.432,0.00014606
+0.308,0.00059193
+

@@ -1,3 +1,1 @@
-"""LangGraph orchestration for HEP-CoPilot multi-agent system"""
-
-__all__ = []
+"""Graph orchestration components for HEP-CoPilot."""

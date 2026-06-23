@@ -1,3 +1,1 @@
-"""Agent modules for HEP-CoPilot"""
-
-__all__ = []
+"""Specialist agents for the HEP-CoPilot research prototype."""

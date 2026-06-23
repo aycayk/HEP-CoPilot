@@ -1,0 +1,86 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t36
+#: name: Appendix Figure 16 left
+#: description: Cross section limits for $\tilde{\tau}$ obtained with the ionization method.
+#: data_file: appendix_figure_16_left.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],Observed cross section upper limits (pb) for Ionization method for direct pair production supersymmetric tau models.
+0.247,0.00062114
+0.308,0.00030116
+0.432,0.00019207
+0.557,0.00015571
+0.651,0.00013571
+0.745,0.0001269
+0.871,0.0001177
+1.029,0.00010707
+1.029,n/a
+1.029,n/a
+1.029,n/a
+0.871,n/a
+0.745,n/a
+0.651,n/a
+0.557,n/a
+0.432,n/a
+0.308,n/a
+0.247,n/a
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],Median expected cross section upper limits (pb) for Ionization method for direct pair production supersymmetric tau models.
+0.247,0.00056797
+0.308,0.00027674
+0.432,0.00016997
+0.557,0.00013325
+0.651,0.00011808
+0.745,0.00011082
+0.871,9.8647e-05
+1.029,9.2159e-05
+1.029,n/a
+1.029,n/a
+1.029,n/a
+0.871,n/a
+0.745,n/a
+0.651,n/a
+0.557,n/a
+0.432,n/a
+0.308,n/a
+0.247,n/a
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Ionization method for direct pair production supersymmetric tau models.
+0.247,0.00074291
+0.308,0.00034362
+0.432,0.00022054
+0.557,0.00017207
+0.651,0.00015707
+0.745,0.00014102
+0.871,0.00013727
+1.029,0.0001253
+1.029,0.0001253
+1.029,8.934e-05
+1.029,8.934e-05
+0.871,9.5755e-05
+0.745,0.00010646
+0.651,0.00011395
+0.557,0.00012798
+0.432,0.00016181
+0.308,0.00025706
+0.247,0.00053239
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Ionization method for direct pair production supersymmetric tau models.
+0.247,0.0010325
+0.308,0.00051873
+0.432,0.00032085
+0.557,0.00025829
+0.651,0.00023111
+0.745,0.00021095
+0.871,0.00020028
+1.029,0.00017683
+1.029,0.00017683
+1.029,8.7616e-05
+1.029,8.7616e-05
+0.871,9.4907e-05
+0.745,0.00010431
+0.651,0.00011204
+0.557,0.00012747
+0.432,0.00015751
+0.308,0.00024102
+0.247,0.00053148
+

@@ -1,0 +1,20 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t11
+#: name: Figure 7 right
+#: description: Cross section limits for Z prime to multicharged tau prime model for both background prediction methods. All Z prime models assume a narrow width, and a 100% branching fraction to 600 GeV tau primes.
+#: data_file: figure_7_right.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: 
+$\mathrm{mass}_{Z'}$ [TeV],Observed cross section upper limits (pb) for Mass method for $|Q| = 2e$ $\tau'$ produced via a $Z'$.
+3.0,4.3113e-05
+4.0,4.5572e-05
+5.0,4.7203e-05
+6.0,5.0489e-05
+7.0,5.3013e-05
+
+$\mathrm{mass}_{Z'}$ [TeV],Observed cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$ produced via a $Z'$.
+3.0,4.9991e-05
+4.0,6.9609e-05
+5.0,6.9114e-05
+6.0,6.8843e-05
+7.0,5.4827e-05
+

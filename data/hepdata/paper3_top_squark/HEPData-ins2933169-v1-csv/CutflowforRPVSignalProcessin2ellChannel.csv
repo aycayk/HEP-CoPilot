@@ -1,0 +1,72 @@
+#: table_doi: 10.17182/hepdata.156817.v1/t5
+#: name: Cutflow for RPV Signal Process in $2\ell$ Channel
+#: description: Cutflows and signal efficiencies for the RPV SUSY model in the $2\ell$ channel corresponding to two values of $m_{\tilde{t}}$.
+#: data_file: cutflow_for_rpv_signal_process_in_$2\ell$_channel.yaml
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+Requirement,Passing events for $m_{\tilde{t}} = 400$ GeV [Events],1 s.d. +,1 s.d. -
+Inclusive,287690.0,154.71,-154.71
+Trigger,73601.0,77.176,-77.176
+JetID,69919.0,75.217,-75.217
+$E_{T}^{Miss}$ Filter,69812.0,75.158,-75.158
+HEM Electron Veto,69812.0,75.158,-75.158
+$H_{T} > 500$ GeV,4728.6,19.103,-19.103
+$N_{Leptons} = 2$,2530.5,13.997,-13.997
+$N_{Jets} \geq 6$ ($p_{T} > 30$ GeV),1790.0,11.768,-11.768
+$N_{b} \geq 1$ ($p_{T} > 30$ GeV),1627.8,11.166,-11.166
+$N_{\mu}^{non-iso} = 0$,1600.1,11.069,-11.069
+Madgraph $H_{T}$ Filter,1600.1,11.069,-11.069
+$m_{ll} < 81$ GeV or $m_{ll} > 101$ GeV,1507.5,10.746,-10.746
+Opposite Charge Requirement,1464.3,10.591,-10.591
+
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+Requirement,Signal Efficiency for $m_{\tilde{t}} = 400$ GeV [A.U.],1 s.d. +,1 s.d. -
+Inclusive,1.0,0.00053777,-0.00053777
+Trigger,0.25583,0.00026826,-0.00026826
+JetID,0.24303,0.00026145,-0.00026145
+$E_{T}^{Miss}$ Filter,0.24266,0.00026124,-0.00026124
+HEM Electron Veto,0.24266,0.00026124,-0.00026124
+$H_{T} > 500$ GeV,0.016436,6.64e-05,-6.64e-05
+$N_{Leptons} = 2$,0.0087958,4.8653e-05,-4.8653e-05
+$N_{Jets} \geq 6$ ($p_{T} > 30$ GeV),0.006222,4.0905e-05,-4.0905e-05
+$N_{b} \geq 1$ ($p_{T} > 30$ GeV),0.005658,3.8811e-05,-3.8811e-05
+$N_{\mu}^{non-iso} = 0$,0.0055618,3.8475e-05,-3.8475e-05
+Madgraph $H_{T}$ Filter,0.0055618,3.8475e-05,-3.8475e-05
+$m_{ll} < 81$ GeV or $m_{ll} > 101$ GeV,0.0052399,3.7352e-05,-3.7352e-05
+Opposite Charge Requirement,0.0050898,3.6812e-05,-3.6812e-05
+
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+Requirement,Passing events for $m_{\tilde{t}} = 800$ GeV [Events],1 s.d. +,1 s.d. -
+Inclusive,4348.1,10.61,-10.61
+Trigger,1530.0,6.2411,-6.2411
+JetID,1436.8,6.0469,-6.0469
+$E_{T}^{Miss}$ Filter,1430.6,6.0337,-6.0337
+HEM Electron Veto,1430.6,6.0337,-6.0337
+$H_{T} > 500$ GeV,99.408,1.5488,-1.5488
+$N_{Leptons} = 2$,97.696,1.5358,-1.5358
+$N_{Jets} \geq 6$ ($p_{T} > 30$ GeV),60.771,1.2113,-1.2113
+$N_{b} \geq 1$ ($p_{T} > 30$ GeV),56.183,1.1596,-1.1596
+$N_{\mu}^{non-iso} = 0$,54.294,1.1411,-1.1411
+Madgraph $H_{T}$ Filter,54.294,1.1411,-1.1411
+$m_{ll} < 81$ GeV or $m_{ll} > 101$ GeV,52.776,1.125,-1.125
+Opposite Charge Requirement,50.982,1.1049,-1.1049
+
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+Requirement,Signal Efficiency for $m_{\tilde{t}} = 800$ GeV [A.U.],1 s.d. +,1 s.d. -
+Inclusive,1.0,0.0024402,-0.0024402
+Trigger,0.35187,0.0014354,-0.0014354
+JetID,0.33044,0.0013907,-0.0013907
+$E_{T}^{Miss}$ Filter,0.32903,0.0013877,-0.0013877
+HEM Electron Veto,0.32903,0.0013877,-0.0013877
+$H_{T} > 500$ GeV,0.022863,0.00035621,-0.00035621
+$N_{Leptons} = 2$,0.022469,0.00035321,-0.00035321
+$N_{Jets} \geq 6$ ($p_{T} > 30$ GeV),0.013976,0.00027859,-0.00027859
+$N_{b} \geq 1$ ($p_{T} > 30$ GeV),0.012921,0.00026669,-0.00026669
+$N_{\mu}^{non-iso} = 0$,0.012487,0.00026244,-0.00026244
+Madgraph $H_{T}$ Filter,0.012487,0.00026244,-0.00026244
+$m_{ll} < 81$ GeV or $m_{ll} > 101$ GeV,0.012138,0.00025873,-0.00025873
+Opposite Charge Requirement,0.011725,0.00025411,-0.00025411
+

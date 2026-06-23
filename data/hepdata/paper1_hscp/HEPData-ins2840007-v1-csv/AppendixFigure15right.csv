@@ -1,0 +1,94 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t35
+#: name: Appendix Figure 15 right
+#: description: Cross section limits for $\tilde{t}$ R-hadrons obtained with the mass  method.
+#: data_file: appendix_figure_15_right.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{\tilde{t}}$ [TeV],Observed cross section upper limits (pb) for Mass method for supersymmetric top R-hadron models.
+1.0,0.00028836
+1.2,0.000279
+1.4,0.00029444
+1.6,0.0003249
+1.8,0.00035268
+2.0,0.00037891
+2.2,0.00038428
+2.4,0.00041033
+2.6,0.00039226
+2.6,n/a
+2.6,n/a
+2.6,n/a
+2.4,n/a
+2.2,n/a
+2.0,n/a
+1.8,n/a
+1.6,n/a
+1.4,n/a
+1.2,n/a
+1.0,n/a
+
+$\mathrm{mass}_{\tilde{t}}$ [TeV],Median expected cross section upper limits (pb) for Mass method for supersymmetric top R-hadron models.
+1.0,0.00029786
+1.2,0.00029237
+1.4,0.00030209
+1.6,0.00033298
+1.8,0.00035505
+2.0,0.0003783
+2.2,0.00039107
+2.4,0.00039967
+2.6,0.00039062
+2.6,n/a
+2.6,n/a
+2.6,n/a
+2.4,n/a
+2.2,n/a
+2.0,n/a
+1.8,n/a
+1.6,n/a
+1.4,n/a
+1.2,n/a
+1.0,n/a
+
+$\mathrm{mass}_{\tilde{t}}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Mass method for supersymmetric top R-hadron models.
+1.0,0.00034415
+1.2,0.00032571
+1.4,0.00033821
+1.6,0.00037332
+1.8,0.00040129
+2.0,0.00042684
+2.2,0.00044634
+2.4,0.00045577
+2.6,0.0004467
+2.6,0.0004467
+2.6,0.00033597
+2.6,0.00033597
+2.4,0.00034539
+2.2,0.0003416
+2.0,0.00032641
+1.8,0.00030979
+1.6,0.0002889
+1.4,0.00026159
+1.2,0.00026026
+1.0,0.0002599
+
+$\mathrm{mass}_{\tilde{t}}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Mass method for supersymmetric top R-hadron models.
+1.0,0.00052726
+1.2,0.00046483
+1.4,0.00041322
+1.6,0.00040792
+1.8,0.000435
+2.0,0.00046675
+2.2,0.00049
+2.4,0.00050127
+2.6,0.00048873
+2.6,0.00048873
+2.6,0.00028642
+2.6,0.00028642
+2.4,0.00030057
+2.2,0.00028954
+2.0,0.0002774
+1.8,0.00026889
+1.6,0.00024922
+1.4,0.00023659
+1.2,0.00022326
+1.0,0.00023019
+

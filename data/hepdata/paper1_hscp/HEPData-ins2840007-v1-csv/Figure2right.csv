@@ -1,0 +1,28 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t4
+#: name: Figure 2 right
+#: description: The $G_{\text{i}}^{\text{Strips}}$ distribution in the PASS region for events passing the event selection and with $55  < p_{\mathrm{T}} < 200$ GeV.
+#: data_file: figure_2_right.yaml
+#: keyword observables: N
+#: keyword phrases: 
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of data events
+0.02,0.0,0.04,1977600.0
+0.06,0.04,0.08,272860.0
+0.1,0.08,0.12,54807.0
+0.14,0.12,0.16,15749.0
+0.18,0.16,0.2,5094.0
+0.22,0.2,0.24,1782.0
+0.26,0.24,0.28,619.0
+0.30000000000000004,0.28,0.32,218.0
+0.66,0.32,1.0,153.0
+
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of background events
+0.02,0.0,0.04,1977300.0
+0.06,0.04,0.08,272840.0
+0.1,0.08,0.12,55001.0
+0.14,0.12,0.16,15787.0
+0.18,0.16,0.2,5134.4
+0.22,0.2,0.24,1764.6
+0.26,0.24,0.28,643.76
+0.30000000000000004,0.28,0.32,233.87
+0.66,0.32,1.0,148.35
+

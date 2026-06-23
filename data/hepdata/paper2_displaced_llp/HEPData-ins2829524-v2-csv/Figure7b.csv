@@ -1,0 +1,36 @@
+#: table_doi: 10.17182/hepdata.153947.v2/t8
+#: name: Figure 7b
+#: description: The 95% CL limits on the dark-sector top quark partner mass $m_{T}$ for different hidden glueball masses $m_{0}$ in the folded SUSY model.
+#: data_file: figure_7b.yaml
+$m_{0}$ [GeV],expected limits on $m_{T}$ [GeV]
+15.0,161.0
+16.0,171.0
+17.0,182.0
+18.0,193.0
+19.0,206.0
+20.0,215.0
+21.0,222.0
+22.0,231.0
+23.0,238.0
+24.0,238.0
+25.0,243.0
+26.0,216.0
+26.0,216.0
+25.0,173.0
+
+$m_{0}$ [GeV],observed limits on $m_{T}$ [GeV]
+15.0,162.0
+16.0,173.0
+17.0,184.0
+18.0,195.0
+19.0,208.0
+20.0,218.0
+21.0,225.0
+22.0,234.0
+23.0,242.0
+24.0,242.0
+25.0,247.0
+26.0,225.0
+26.0,216.0
+25.0,162.0
+

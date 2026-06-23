@@ -1,0 +1,42 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t47
+#: name: Appendix Figure 21 right
+#: description: Two-dimensional exclusion showing the observed cross section limit as a function of the masses of the $\tau'$ (on the $x$ axis) and of the $Z'$ boson (on the $y$ axis), for the mass method.
+#: data_file: appendix_figure_21_right.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$m_{\tau'^{2e}}$ (GeV),$m_{Z'}$ (GeV),Observed upper cross section limit (pb)
+200,3000,4.7115e-05
+400,3000,4.7089e-05
+600,3000,5.0965e-05
+1000,3000,4.9442e-05
+1200,3000,5.6262e-05
+1400,3000,0.0027618
+200,4000,4.5133e-05
+400,4000,4.5308e-05
+600,4000,4.52e-05
+800,4000,3.2026e-05
+1000,4000,4.3462e-05
+1200,4000,4.3428e-05
+1400,4000,4.4343e-05
+200,5000,4.8416e-05
+400,5000,4.749e-05
+600,5000,4.4842e-05
+800,5000,4.3321e-05
+1000,5000,4.5667e-05
+1200,5000,4.434e-05
+1400,5000,4.4944e-05
+200,6000,5.5065e-05
+400,6000,5.1656e-05
+600,6000,5.0489e-05
+800,6000,4.9741e-05
+1000,6000,5.0695e-05
+1200,6000,4.9249e-05
+1400,6000,4.8769e-05
+200,7000,6.9173e-05
+400,7000,5.501e-05
+600,7000,5.409e-05
+800,7000,4.9588e-05
+1000,7000,4.5782e-05
+1200,7000,5.4592e-05
+1400,7000,5.4171e-05
+

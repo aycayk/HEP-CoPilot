@@ -83,12 +83,12 @@ def get_ollama_client():
         client = ollama.Client(host=base_url)
         client = _OllamaClientWrapper(client)
         
-        logger.info(f"✅ Ollama client initialized: {base_url}")
+        logger.info(f"Ollama client initialized: {base_url}")
         _OLLAMA_CLIENT_INSTANCE = client
         return client
         
     except Exception as e:
-        logger.error(f"❌ Failed to create Ollama client: {e}")
+        logger.error(f"Failed to create Ollama client: {e}")
         raise
 
 
@@ -127,7 +127,7 @@ def generate_response(prompt: str, model: str = None, temperature: float = None)
         return response.get('response', '')
         
     except Exception as e:
-        logger.error(f"❌ Ollama generation failed: {e}")
+        logger.error(f"Ollama generation failed: {e}")
         raise
 
 
@@ -170,5 +170,5 @@ def chat_response(messages: list, model: str = None, temperature: float = None) 
         return getattr(msg, 'content', '') or ''
         
     except Exception as e:
-        logger.error(f"❌ Ollama chat failed: {e}")
+        logger.error(f"Ollama chat failed: {e}")
         raise

@@ -7,8 +7,34 @@ import re
 from typing import Dict, List, Any, Optional, Tuple
 from pathlib import Path
 
-from utils.latex_utils import LaTeXCleaner
 from utils.logger import logger
+
+
+class LaTeXCleaner:
+    """Small LaTeX-to-text cleaner used by the public parser."""
+
+    _command_with_arg = re.compile(r"\\[a-zA-Z]+\*?(?:\[[^\]]*\])?\{([^{}]*)\}")
+    _command = re.compile(r"\\[a-zA-Z]+\*?(?:\[[^\]]*\])?")
+    _math_delimiters = re.compile(r"(\$|\\\[|\\\]|\\\(|\\\))")
+
+    def clean(self, text: str) -> str:
+        """Remove common LaTeX markup while preserving readable content."""
+
+        if not text:
+            return ""
+
+        cleaned = text
+        for _ in range(4):
+            new = self._command_with_arg.sub(r"\1", cleaned)
+            if new == cleaned:
+                break
+            cleaned = new
+
+        cleaned = self._command.sub("", cleaned)
+        cleaned = self._math_delimiters.sub("", cleaned)
+        cleaned = cleaned.replace("~", " ")
+        cleaned = re.sub(r"\s+", " ", cleaned)
+        return cleaned.strip()
 
 
 class LaTeXParser:
@@ -100,7 +126,7 @@ class LaTeXParser:
         return paper
 
     def _expand_inputs(self, text: str, base_dir: Path, max_depth: int = 6) -> str:
-        """Best-effort expansion of \input{...} and \include{...}.
+        r"""Best-effort expansion of \input{...} and \include{...}.
 
         This improves extraction for arXiv sources that split content into chapters.
         We keep it conservative to avoid infinite recursion.

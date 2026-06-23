@@ -8,7 +8,7 @@ Problem this solves:
 - User asks: "gluino mass limit"
 - System retrieves: top squark cross-section plot  
 - Without guard: ReasoningAgent hallucinates using wrong figure
-- With guard: Mismatch detected → REJECT before hallucination
+- With guard: Mismatch detected -> REJECT before hallucination
 
 This is a HARD check, not a soft LLM prompt suggestion.
 """
@@ -66,9 +66,7 @@ class ObservableType(str, Enum):
     OTHER = "other"
 
 
-# ═══════════════════════════════════════════════════════════════════════════
 # PARTICLE EXTRACTION PATTERNS
-# ═══════════════════════════════════════════════════════════════════════════
 
 PARTICLE_PATTERNS: Dict[ParticleType, List[re.Pattern]] = {
     ParticleType.GLUINO: [
@@ -143,9 +141,7 @@ PARTICLE_PATTERNS: Dict[ParticleType, List[re.Pattern]] = {
     ],
 }
 
-# ═══════════════════════════════════════════════════════════════════════════
 # OBSERVABLE EXTRACTION PATTERNS
-# ═══════════════════════════════════════════════════════════════════════════
 
 OBSERVABLE_PATTERNS: Dict[ObservableType, List[re.Pattern]] = {
     ObservableType.MASS_LIMIT: [
@@ -161,7 +157,7 @@ OBSERVABLE_PATTERNS: Dict[ObservableType, List[re.Pattern]] = {
         re.compile(r'limit.*cross.?section', re.I),
         re.compile(r'upper\s*limit.*sigma', re.I),
         re.compile(r'95%?\s*CL.*cross.?section', re.I),
-        re.compile(r'σ\s*limit', re.I),
+        re.compile(r'sigma\s*limit', re.I),
         re.compile(r'\\sigma.*limit', re.I),
     ],
     ObservableType.EXCLUSION_2D: [
@@ -262,9 +258,7 @@ class ConsistencyResult:
         }
 
 
-# ═══════════════════════════════════════════════════════════════════════════
 # EXTRACTION FUNCTIONS
-# ═══════════════════════════════════════════════════════════════════════════
 
 def extract_particles_from_text(text: str) -> Set[ParticleType]:
     """Extract all mentioned particles from text."""
@@ -391,9 +385,7 @@ def extract_figure_physics(
     )
 
 
-# ═══════════════════════════════════════════════════════════════════════════
 # CONSISTENCY CHECK
-# ═══════════════════════════════════════════════════════════════════════════
 
 # Particles that should NEVER be confused with each other
 INCOMPATIBLE_PARTICLES: List[Tuple[ParticleType, ParticleType]] = [
@@ -462,13 +454,13 @@ def check_observable_consistency(
         figure_id=figure_id,
     )
     
-    # ─────────────────────────────────────────────────────────────────
+    # -
     # HARD CHECK: Primary particle must match
-    # ─────────────────────────────────────────────────────────────────
+    # -
     q_particle = q_physics.primary_particle
     f_particle = f_physics.primary_particle
     
-    # If question has specific particle but figure has different one → CRITICAL
+    # If question has specific particle but figure has different one -> CRITICAL
     if q_particle != ParticleType.UNKNOWN and f_particle != ParticleType.UNKNOWN:
         if not are_particles_compatible(q_particle, f_particle):
             reason = (
@@ -476,7 +468,7 @@ def check_observable_consistency(
                 f"but figure shows {f_particle.value}. "
                 f"These are incompatible physics observables."
             )
-            logger.warning(f"🛑 Observable guard REJECT: {reason}")
+            logger.warning(f"Observable guard reject: {reason}")
             return ConsistencyResult(
                 is_consistent=False,
                 confidence=0.95,  # Very confident this is wrong
@@ -486,13 +478,13 @@ def check_observable_consistency(
                 severity="critical",
             )
     
-    # If question has particle but figure has NONE detected → WARNING
+    # If question has particle but figure has NONE detected -> WARNING
     if q_particle != ParticleType.UNKNOWN and f_particle == ParticleType.UNKNOWN:
         reason = (
             f"Question asks about {q_particle.value}, but figure caption "
             f"doesn't clearly mention this particle. May be irrelevant."
         )
-        logger.info(f"⚠️ Observable guard WARNING: {reason}")
+        logger.info(f"Observable guard warning: {reason}")
         return ConsistencyResult(
             is_consistent=True,  # Allow but with warning
             confidence=0.6,
@@ -502,13 +494,13 @@ def check_observable_consistency(
             severity="warning",
         )
     
-    # ─────────────────────────────────────────────────────────────────
+    # -
     # SOFT CHECK: Observable type should roughly match
-    # ─────────────────────────────────────────────────────────────────
+    # -
     q_obs = q_physics.observable
     f_obs = f_physics.observable
     
-    # If asking for mass limit but figure shows efficiency → WARNING
+    # If asking for mass limit but figure shows efficiency -> WARNING
     if q_obs == ObservableType.MASS_LIMIT and f_obs == ObservableType.EFFICIENCY:
         reason = (
             f"Question asks about mass limit, but figure shows efficiency. "
@@ -523,9 +515,9 @@ def check_observable_consistency(
             severity="warning",
         )
     
-    # ─────────────────────────────────────────────────────────────────
+    # -
     # PASSED: Figures appears consistent
-    # ─────────────────────────────────────────────────────────────────
+    # -
     return ConsistencyResult(
         is_consistent=True,
         confidence=min(q_physics.confidence, f_physics.confidence),
@@ -591,6 +583,6 @@ def filter_consistent_figures(
             consistent.append(fig)
     
     if rejections:
-        logger.warning(f"🛑 Observable guard filtered {len(rejections)} inconsistent figures")
+        logger.warning(f"Observable guard filtered {len(rejections)} inconsistent figures")
     
     return consistent, rejections

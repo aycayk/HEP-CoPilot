@@ -27,23 +27,23 @@ def init_database(drop_existing=False):
         conn = psycopg2.connect(
             host=db_config.get('host', 'localhost'),
             port=db_config.get('port', 5432),
-            database=db_config.get('database', 'hep_copilot'),
+            database=db_config.get('name', db_config.get('database', 'hep_copilot')),
             user=db_config.get('user', 'postgres'),
             password=db_config.get('password', '')
         )
         conn.autocommit = True
         cur = conn.cursor()
         
-        logger.info(f"Connected to database: {db_config.get('database', 'hep_copilot')}")
+        logger.info(f"Connected to database: {db_config.get('name', db_config.get('database', 'hep_copilot'))}")
         
         # Enable pgvector extension
         logger.info("Enabling pgvector extension...")
         cur.execute("CREATE EXTENSION IF NOT EXISTS vector")
-        logger.info("✅ pgvector extension enabled")
+        logger.info("pgvector extension enabled")
         
         # Drop tables if requested
         if drop_existing:
-            logger.warning("⚠️  Dropping all existing tables...")
+            logger.warning("Dropping all existing tables...")
             tables = [
                 'query_logs', 'cross_references', 'hep_bins', 'hep_figures',
                 'table_rows', 'hep_tables', 'equations', 'sections',
@@ -69,7 +69,7 @@ def init_database(drop_existing=False):
         
         # Execute schema (may have multiple statements)
         cur.execute(schema_sql)
-        logger.info("✅ Schema executed successfully")
+        logger.info("Schema executed successfully")
         
         # Verify tables
         cur.execute("""
@@ -80,7 +80,7 @@ def init_database(drop_existing=False):
             ORDER BY table_name
         """)
         tables = cur.fetchall()
-        logger.info(f"✅ Created {len(tables)} tables:")
+        logger.info(f"Created {len(tables)} tables:")
         for table in tables:
             logger.info(f"   - {table[0]}")
         
@@ -88,14 +88,14 @@ def init_database(drop_existing=False):
         cur.close()
         conn.close()
         
-        logger.info("✅ Database initialization complete!")
+        logger.info("Database initialization complete.")
         return True
         
     except psycopg2.Error as e:
-        logger.error(f"❌ Database error: {e}")
+        logger.error(f"Database error: {e}")
         return False
     except Exception as e:
-        logger.error(f"❌ Unexpected error: {e}")
+        logger.error(f"Unexpected error: {e}")
         return False
 
 
@@ -106,7 +106,7 @@ def test_connection():
         conn = psycopg2.connect(
             host=db_config.get('host', 'localhost'),
             port=db_config.get('port', 5432),
-            database=db_config.get('database', 'hep_copilot'),
+            database=db_config.get('name', db_config.get('database', 'hep_copilot')),
             user=db_config.get('user', 'postgres'),
             password=db_config.get('password', '')
         )
@@ -123,12 +123,12 @@ def test_connection():
         cur.close()
         conn.close()
         
-        logger.info("✅ Connection test successful")
-        logger.info(f"✅ pgvector extension: {'installed' if vector_ext else 'NOT INSTALLED'}")
+        logger.info("Connection test successful")
+        logger.info(f"pgvector extension: {'installed' if vector_ext else 'NOT INSTALLED'}")
         return True
         
     except Exception as e:
-        logger.error(f"❌ Connection test failed: {e}")
+        logger.error(f"Connection test failed: {e}")
         return False
 
 
@@ -148,12 +148,6 @@ def load_sample_data():
     
     parser = LaTeXParser()
     embed = get_embedding_model()
-    # Optional: auto-match to HEPData
-    try:
-        from data_sources.hepdata_match import match_paper_to_hepdata
-    except Exception:
-        match_paper_to_hepdata = None
-    
     # Load .tex files
     tex_files = list(sample_dir.glob('*.tex'))
     logger.info(f"Found {len(tex_files)} .tex files")
@@ -178,16 +172,6 @@ def load_sample_data():
                 'embedding': abstract_embedding,
             }
 
-            # Best-effort HEPData linking (auto-accept only if high confidence)
-            if match_paper_to_hepdata and paper_payload['title']:
-                accepted, ranked = match_paper_to_hepdata(
-                    title=paper_payload['title'],
-                    arxiv_id=paper_payload['arxiv_id'],
-                )
-                if accepted:
-                    paper_payload['hepdata_record_id'] = accepted.record_id
-                    paper_payload['hepdata_version'] = 1
-
             paper_id = db.insert_paper(paper_payload)
             
             # Insert sections
@@ -208,14 +192,14 @@ def load_sample_data():
             if sections_data:
                 db.bulk_insert_sections(sections_data)
             
-            logger.info(f"✅ Loaded paper: {paper_data.get('title', 'Untitled')[:50]}...")
+            logger.info(f"Loaded paper: {paper_data.get('title', 'Untitled')[:50]}...")
             
         except Exception as e:
             logger.error(f"Failed to load {tex_file.name}: {e}")
     
     # Show stats
     stats = db.get_stats()
-    logger.info("✅ Sample data loaded:")
+    logger.info("Sample data loaded:")
     for key, value in stats.items():
         logger.info(f"   - {key}: {value}")
 

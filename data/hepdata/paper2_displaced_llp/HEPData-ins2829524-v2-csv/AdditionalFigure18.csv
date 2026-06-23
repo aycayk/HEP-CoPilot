@@ -1,0 +1,41 @@
+#: table_doi: 10.17182/hepdata.153947.v2/t18
+#: name: Additional Figure 18
+#: description: The 95% CL upper limits on the branching fraction for the $125~\mathrm{GeV}$ Higgs boson to decay to a pair of dark quarks $\mathcal{B}(\mathrm{H}\to \mathrm{Q_{dark}\overline{Q}_{dark}})$ when the dark sector $N_{f}=7$, $N_{c}=3$. The dark pion $\pi_{\mathrm{dark}}$ is assumed to decay to a pair of down quarks. The upper limits are shown for different dark pion masses $m_{\pi_{\mathrm{dark}}}$ and proper decay lengths $c\tau_{\pi_{\mathrm{dark}}}$, with $\Lambda_{\mathrm{dark}}/m_{\pi_{\mathrm{dark}}}=2$, $m_{\rho_{\mathrm{dark}}}/m_{\pi_{\mathrm{dark}}}=4$. 
+#: data_file: additional_figure_18.yaml
+#: keyword observables: Branching fraction limits
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=10~\mathrm{GeV}$, expected limits",$68\%$ region +,$68\%$ region -
+1.0,0.17997,0.11621,-0.063364
+3.0,0.034077,0.020375,-0.011598
+10.0,0.014163,0.0082425,-0.004814
+30.0,0.010809,0.0063334,-0.0036515
+100.0,0.015228,0.0089229,-0.0051445
+300.0,0.034397,0.020566,-0.011706
+1000.0,0.36675,0.25437,-0.1335
+
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=10~\mathrm{GeV}$, observed limits"
+1.0,0.17055
+3.0,0.03232
+10.0,0.013366
+30.0,0.01026
+100.0,0.01445
+300.0,0.032659
+1000.0,0.34719
+
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=20~\mathrm{GeV}$, expected limits",$68\%$ region +,$68\%$ region -
+1.0,0.05463,0.033099,-0.018592
+3.0,0.0098504,0.0057326,-0.0033481
+10.0,0.0052181,0.0030367,-0.0017628
+30.0,0.0052181,0.0030367,-0.0017628
+100.0,0.006842,0.0040091,-0.0023114
+300.0,0.016559,0.0097029,-0.0056357
+1000.0,0.091582,0.056218,-0.03178
+
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=20~\mathrm{GeV}$, observed limits"
+1.0,0.051841
+3.0,0.0092953
+10.0,0.0049255
+30.0,0.0049238
+100.0,0.0064758
+300.0,0.015629
+1000.0,0.086743
+

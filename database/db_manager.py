@@ -26,6 +26,10 @@ class _DisabledDatabaseProxy:
         )
 
 
+class _LazyDatabaseProxy:
+    def __getattr__(self, name):
+        return getattr(get_db(), name)
+
 
 # Global connection pool
 _DB_POOL_INSTANCE = None
@@ -55,17 +59,17 @@ class DatabaseManager:
                 maxconn=db_config.get('pool_size', 10),
                 host=db_config.get('host', 'localhost'),
                 port=db_config.get('port', 5432),
-                database=db_config.get('database', 'hep_copilot'),
+                database=db_config.get('name', db_config.get('database', 'hep_copilot')),
                 user=db_config.get('user', 'postgres'),
                 password=db_config.get('password', '')
             )
             
             _DB_POOL_INSTANCE = pool_instance
             self.pool = pool_instance
-            logger.info(f"✅ Database pool created: {db_config.get('database')}@{db_config.get('host')}")
+            logger.info(f"Database pool created: {db_config.get('name', db_config.get('database'))}@{db_config.get('host')}")
             
         except Exception as e:
-            logger.error(f"❌ Failed to create database pool: {e}")
+            logger.error(f"Failed to create database pool: {e}")
             raise
     
     @contextmanager
@@ -110,9 +114,9 @@ class DatabaseManager:
             finally:
                 cur.close()
     
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     # PAPER OPERATIONS
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     
     def resolve_paper_id(self, paper_id_or_inspire: Any) -> Optional[int]:
         """
@@ -140,7 +144,7 @@ class DatabaseManager:
         # Convert to string for pattern matching
         pid_str = str(paper_id_or_inspire).strip()
         
-        # Numeric string → int
+        # Numeric string -�� int
         if pid_str.isdigit():
             return int(pid_str)
         
@@ -246,7 +250,7 @@ class DatabaseManager:
                 cur.execute(sql_query_old, paper_data)
             result = cur.fetchone()
             paper_id = result['paper_id']
-            logger.info(f"✅ Inserted paper: {paper_data['title'][:50]}... (ID: {paper_id})")
+            logger.info(f"Inserted paper: {paper_data['title'][:50]}... (ID: {paper_id})")
             return paper_id
 
     def get_paper_by_arxiv_id(self, arxiv_id: str) -> Optional[Dict[str, Any]]:
@@ -336,9 +340,9 @@ class DatabaseManager:
             cur.execute("SELECT * FROM papers WHERE paper_id = %s", (resolved_id,))
             return cur.fetchone()
     
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     # SECTION OPERATIONS
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     
     def insert_section(self, section_data: Dict[str, Any]) -> int:
         """
@@ -392,7 +396,7 @@ class DatabaseManager:
             ]
             
             execute_values(cur, sql_query, values)
-            logger.info(f"✅ Bulk inserted {len(sections)} sections")
+            logger.info(f"Bulk inserted {len(sections)} sections")
 
     def bulk_insert_equations(self, equations: List[Dict[str, Any]]) -> None:
         """
@@ -435,18 +439,18 @@ class DatabaseManager:
                 execute_values(cur, query, rows, page_size=500)
 
             conn.commit()
-            logger.info(f"✅ Bulk inserted {len(rows)} equations")
+            logger.info(f"Bulk inserted {len(rows)} equations")
         except Exception as e:
             conn.rollback()
-            logger.error(f"❌ Failed bulk insert equations: {e}")
+            logger.error(f"Failed bulk insert equations: {e}")
             raise
         finally:
             self.pool.putconn(conn)
 
     
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     # VECTOR SEARCH OPERATIONS
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     
     def vector_search_sections(
         self,
@@ -514,9 +518,9 @@ class DatabaseManager:
             logger.info(f"Vector search: {len(results)} sections found (top_k={top_k})")
             return results
     
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     # BM25 FULL-TEXT SEARCH
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     
     def bm25_search_sections(
         self,
@@ -576,9 +580,9 @@ class DatabaseManager:
             logger.info(f"BM25 search: {len(results)} sections found")
             return results
     
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     # TABLE OPERATIONS
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     
     def insert_table(self, table_data: Dict[str, Any]) -> int:
         """Insert HEP table"""
@@ -705,9 +709,9 @@ class DatabaseManager:
                 )
             return cur.fetchall()
     
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     # FIGURE OPERATIONS
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     
     def insert_figure(self, figure_data: Dict[str, Any]) -> int:
         """Insert HEP figure"""
@@ -814,9 +818,9 @@ class DatabaseManager:
                 )
             execute_values(cur, sql_query, values)
     
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     # UTILITY METHODS
-    # ═══════════════════════════════════════════════════════════════════
+    # -
     
     def execute_query(self, query: str, params: Optional[Tuple] = None) -> List[Dict[str, Any]]:
         """Execute custom SQL query"""
@@ -853,5 +857,5 @@ def get_db() -> "DatabaseManager":
     return _db_instance
 
 
-# Backward-compatible singleton (lazy + test-friendly)
-db = _DisabledDatabaseProxy() if _DISABLE_SINGLETONS else get_db()
+# Backward-compatible singleton proxy. Importing this module does not connect.
+db = _DisabledDatabaseProxy() if _DISABLE_SINGLETONS else _LazyDatabaseProxy()

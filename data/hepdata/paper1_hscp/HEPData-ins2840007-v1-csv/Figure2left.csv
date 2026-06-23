@@ -1,0 +1,39 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t3
+#: name: Figure 2 left
+#: description: The $G_{\text{i}}^{\text{Strips}}$ distribution in the FAIL region for events passing the event selection and with $55  < p_{\mathrm{T}} < 200$ GeV.
+#: data_file: figure_2_left.yaml
+#: keyword observables: N
+#: keyword phrases: 
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of data events
+0.02,0.0,0.04,11964000.0
+0.06,0.04,0.08,1650900.0
+0.1,0.08,0.12,333000.0
+0.14,0.12,0.16,95562.0
+0.18,0.16,0.2,31108.0
+0.22,0.2,0.24,10660.0
+0.26,0.24,0.28,3920.0
+0.30000000000000004,0.28,0.32,1431.0
+0.66,0.32,1.0,893.0
+
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of signal_stau557 events
+0.02,0.0,0.04,0.00039904
+0.06,0.04,0.08,2.4e-06
+0.1,0.08,0.12,2.4e-06
+0.14,0.12,0.16,2.4e-06
+0.18,0.16,0.2,2.4e-06
+0.22,0.2,0.24,2.4e-06
+0.26,0.24,0.28,2.4e-06
+0.30000000000000004,0.28,0.32,2.4e-06
+0.66,0.32,1.0,4.08e-05
+
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of background events
+0.02,0.0,0.04,11964000.0
+0.06,0.04,0.08,1650900.0
+0.1,0.08,0.12,332800.0
+0.14,0.12,0.16,95524.0
+0.18,0.16,0.2,31068.0
+0.22,0.2,0.24,10677.0
+0.26,0.24,0.28,3895.2
+0.30000000000000004,0.28,0.32,1415.1
+0.66,0.32,1.0,897.65
+

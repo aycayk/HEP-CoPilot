@@ -1,0 +1,62 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t44
+#: name: Appendix Figure 20 left
+#: description: Cross section limits for the production of $Z'$ boson decaying into a pair of $\tau'$ fermions of charge $2e$ (with a branching fraction equal to 1 and a fixed $\tau'$ mass of 600 GeV), obtained with the ionization method.
+#: data_file: appendix_figure_20_left.yaml
+#: keyword observables: 
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{Z'}$ [TeV],Observed cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$ (mass fixed at 600 GeV) produced via a $Z'$.
+3.0,4.9991e-05
+4.0,6.9609e-05
+5.0,6.9114e-05
+6.0,6.8843e-05
+7.0,5.4827e-05
+7.0,n/a
+7.0,n/a
+7.0,n/a
+6.0,n/a
+5.0,n/a
+4.0,n/a
+3.0,n/a
+
+$\mathrm{mass}_{Z'}$ [TeV],Median expected cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$ (mass fixed at 600 GeV) produced via a $Z'$.
+3.0,4.1429e-05
+4.0,4.8466e-05
+5.0,5.0315e-05
+6.0,5.1014e-05
+7.0,4.2941e-05
+7.0,n/a
+7.0,n/a
+7.0,n/a
+6.0,n/a
+5.0,n/a
+4.0,n/a
+3.0,n/a
+
+$\mathrm{mass}_{Z'}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$ (mass fixed at 600 GeV) produced via a $Z'$.
+3.0,6.0392e-05
+4.0,8.1781e-05
+5.0,8.3424e-05
+6.0,8.0976e-05
+7.0,6.1235e-05
+7.0,6.1235e-05
+7.0,4.0414e-05
+7.0,4.0414e-05
+6.0,4.5231e-05
+5.0,4.386e-05
+4.0,4.2376e-05
+3.0,3.7531e-05
+
+$\mathrm{mass}_{Z'}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$ (mass fixed at 600 GeV) produced via a $Z'$.
+3.0,9.3191e-05
+4.0,0.00015653
+5.0,0.00015678
+6.0,0.00014685
+7.0,0.00010809
+7.0,0.00010809
+7.0,3.8928e-05
+7.0,3.8928e-05
+6.0,4.1949e-05
+5.0,4.1836e-05
+4.0,4.1633e-05
+3.0,3.7076e-05
+

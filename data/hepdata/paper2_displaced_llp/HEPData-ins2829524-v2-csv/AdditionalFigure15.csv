@@ -1,0 +1,59 @@
+#: table_doi: 10.17182/hepdata.153947.v2/t15
+#: name: Additional Figure 15
+#: description: The 95% CL upper limits on the branching fraction for the $125~\mathrm{GeV}$ Higgs boson to decay to a pair of dark quarks $\mathcal{B}(\mathrm{H}\to \mathrm{Q_{dark}\overline{Q}_{dark}})$ when the dark sector $N_{f}=1$, $N_{c}=3$. The dark pion $\pi_{\mathrm{dark}}$ is assumed to decay to a pair of gluons. The upper limits are shown for different dark pion masses $m_{\pi_{\mathrm{dark}}}$ and proper decay lengths $c\tau_{\pi_{\mathrm{dark}}}$, with $\Lambda_{\mathrm{dark}}/m_{\pi_{\mathrm{dark}}}=2.5$, $m_{\rho_{\mathrm{dark}}}/m_{\pi_{\mathrm{dark}}}=2.5$. 
+#: data_file: additional_figure_15.yaml
+#: keyword observables: Branching fraction limits
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=10~\mathrm{GeV}$, expected limits",$68\%$ region +,$68\%$ region -
+1.0,1.3375,1.2262,-0.55397
+3.0,0.050938,0.031268,-0.017676
+10.0,0.020391,0.012192,-0.0069396
+30.0,0.016719,0.0099962,-0.0056899
+100.0,0.02375,0.0142,-0.0080829
+300.0,0.077188,0.049843,-0.027176
+1000.0,1.185,1.1998,-0.51236
+
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=10~\mathrm{GeV}$, observed limits"
+1.0,1.258
+3.0,0.048111
+10.0,0.019321
+30.0,0.015845
+100.0,0.022512
+300.0,0.073067
+1000.0,1.1139
+
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=15~\mathrm{GeV}$, expected limits",$68\%$ region +,$68\%$ region -
+1.0,0.25625,0.18181,-0.093935
+3.0,0.034531,0.021197,-0.011895
+10.0,0.011797,0.0069124,-0.0039853
+30.0,0.0090234,0.0052873,-0.0030484
+100.0,0.013125,0.0077429,-0.0044669
+300.0,0.038281,0.023194,-0.013187
+1000.0,0.2225,0.15787,-0.082134
+
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=15~\mathrm{GeV}$, observed limits"
+1.0,0.2425
+3.0,0.032752
+10.0,0.01116
+30.0,0.0085462
+100.0,0.012429
+300.0,0.036268
+1000.0,0.20974
+
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=20~\mathrm{GeV}$, expected limits",$68\%$ region +,$68\%$ region -
+1.0,0.15813,0.10967,-0.05756
+3.0,0.023203,0.013873,-0.0079931
+10.0,0.0077344,0.0045319,-0.0026129
+30.0,0.0071094,0.0041657,-0.0024018
+100.0,0.0094141,0.0055162,-0.0032039
+300.0,0.027031,0.016162,-0.0091996
+1000.0,0.34625,0.25671,-0.13023
+
+$c\tau_{\pi_{\mathrm{dark}}}$ [mm],"$m_{\pi_{\mathrm{dark}}}=20~\mathrm{GeV}$, observed limits"
+1.0,0.14931
+3.0,0.021883
+10.0,0.0073204
+30.0,0.0067333
+100.0,0.008879
+300.0,0.025639
+1000.0,0.32597
+

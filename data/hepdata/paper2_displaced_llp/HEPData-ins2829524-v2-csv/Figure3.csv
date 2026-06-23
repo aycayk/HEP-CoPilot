@@ -1,0 +1,50 @@
+#: table_doi: 10.17182/hepdata.153947.v2/t1
+#: name: Figure 3
+#: description: The predicted background yields and the number of observed events for the data with $g_{\mathrm{prompt-veto}}>0.985$, shown for different bins of the displacd-dijet GNN score $g_{\mathrm{displaced}}$. Expected signal yields for the $\mathrm{H \to SS}$, $\mathrm{S \to b\overline{b}}$ signature are also shown for models with $m_{\mathrm{S}}=40~\mathrm{GeV}$, and $c \tau_{0}=1$, $10$ or $100\mathrm{mm}$, assuming a branching fraction of $1\%$ for the $\mathrm{H \to SS}$ decay.
+#: data_file: figure_3.yaml
+#: keyword observables: N
+$g_{\mathrm{displaced}}$,$g_{\mathrm{displaced}}$ LOW,$g_{\mathrm{displaced}}$ HIGH,Predicted background,Background prediction uncertainty +,Background prediction uncertainty -
+0.965,0.96,0.97,68.39,12.6,-12.6
+0.975,0.97,0.98,67.55,9.46,-9.46
+0.985,0.98,0.99,76.18,8.95,-8.95
+0.9924999999999999,0.99,0.995,38.82,5.08,-5.08
+0.9964999999999999,0.995,0.998,25.41,3.87,-3.87
+0.9982500000000001,0.998,0.9985,2.83,1.17,-1.17
+0.99925,0.9985,1.0,3.34,1.28,-1.28
+
+$g_{\mathrm{displaced}}$,$g_{\mathrm{displaced}}$ LOW,$g_{\mathrm{displaced}}$ HIGH,Data
+0.965,0.96,0.97,52.0
+0.975,0.97,0.98,77.0
+0.985,0.98,0.99,72.0
+0.9924999999999999,0.99,0.995,45.0
+0.9964999999999999,0.995,0.998,26.0
+0.9982500000000001,0.998,0.9985,5.0
+0.99925,0.9985,1.0,3.0
+
+$g_{\mathrm{displaced}}$,$g_{\mathrm{displaced}}$ LOW,$g_{\mathrm{displaced}}$ HIGH,"$m_{\mathrm{S}}$ = 40 GeV, $c\tau_{0}$ = 1 mm"
+0.965,0.96,0.97,0.21347
+0.975,0.97,0.98,0.30881
+0.985,0.98,0.99,0.55855
+0.9924999999999999,0.99,0.995,0.73798
+0.9964999999999999,0.995,0.998,1.485
+0.9982500000000001,0.998,0.9985,0.69026
+0.99925,0.9985,1.0,4.0758
+
+$g_{\mathrm{displaced}}$,$g_{\mathrm{displaced}}$ LOW,$g_{\mathrm{displaced}}$ HIGH,"$m_{\mathrm{S}}$ = 40 GeV, $c\tau_{0}$ = 10 mm"
+0.965,0.96,0.97,0.43566
+0.975,0.97,0.98,0.66868
+0.985,0.98,0.99,1.4286
+0.9924999999999999,0.99,0.995,2.5126
+0.9964999999999999,0.995,0.998,7.7405
+0.9982500000000001,0.998,0.9985,4.4072
+0.99925,0.9985,1.0,22.766
+
+$g_{\mathrm{displaced}}$,$g_{\mathrm{displaced}}$ LOW,$g_{\mathrm{displaced}}$ HIGH,"$m_{\mathrm{S}}$ = 40 GeV, $c\tau_{0}$ = 100 mm"
+0.965,0.96,0.97,0.61803
+0.975,0.97,0.98,1.0436
+0.985,0.98,0.99,2.1074
+0.9924999999999999,0.99,0.995,3.1408
+0.9964999999999999,0.995,0.998,8.622
+0.9982500000000001,0.998,0.9985,4.0628
+0.99925,0.9985,1.0,16.302
+

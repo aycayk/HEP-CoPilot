@@ -1,0 +1,179 @@
+#: table_doi: 10.17182/hepdata.156817.v1/t19
+#: name: Fit for RPV $2\ell$ Channel ($m_{\tilde{t}} = 400$ GeV)
+#: description: The $N_{jets}$ distributions from the background-only fits to data in the $2\ell$. The signal distribution overlaid corresponds to the RPV model with $m_{\tilde{t}} = 400$ GeV with the signal strength parameter $r$ set to one. The four pannels in each row show the $N_{jets}$ distributions for the A, B, C, and D regions (left to right).
+#: data_file: fit_for_rpv_$2\ell$_channel_($m_{\tilde{t}}_=_400$_gev).yaml
+#: Process,$t \bar{t}$
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+$N_{Jets}$-ABCD Bins,Number of events [Events/bin],Stat + Syst (1 s.d.) +,Stat + Syst (1 s.d.) -
+Region A $N_{Jets} = 6$,578.23,26.744,-26.744
+Region A $N_{Jets} = 7$,296.27,19.518,-19.518
+Region A $N_{Jets} = 8$,107.99,10.572,-10.572
+Region A $N_{Jets} = 9$,23.237,4.2935,-4.2935
+Region A $N_{Jets} = 10$,9.8735,2.6556,-2.6556
+Region B $N_{Jets} = 6$,887.23,36.787,-36.787
+Region B $N_{Jets} = 7$,393.69,21.664,-21.664
+Region B $N_{Jets} = 8$,139.48,10.458,-10.458
+Region B $N_{Jets} = 9$,34.01,5.5977,-5.5977
+Region B $N_{Jets} = 10$,14.89,3.5607,-3.5607
+Region C $N_{Jets} = 6$,1583.2,47.349,-47.349
+Region C $N_{Jets} = 7$,639.26,30.75,-30.75
+Region C $N_{Jets} = 8$,228.45,13.99,-13.99
+Region C $N_{Jets} = 9$,54.838,6.7424,-6.7424
+Region C $N_{Jets} = 10$,14.546,3.3008,-3.3008
+Region D $N_{Jets} = 6$,2809.0,76.457,-76.457
+Region D $N_{Jets} = 7$,1036.1,45.011,-45.011
+Region D $N_{Jets} = 8$,323.1,19.207,-19.207
+Region D $N_{Jets} = 9$,76.944,8.9047,-8.9047
+Region D $N_{Jets} = 10$,22.023,4.7369,-4.7369
+
+#: Process,QCD Multijet
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+$N_{Jets}$-ABCD Bins,Number of events [Events/bin],Stat + Syst (1 s.d.) +,Stat + Syst (1 s.d.) -
+Region A $N_{Jets} = 6$,17.934,5.6454,-5.6454
+Region A $N_{Jets} = 7$,12.178,6.8107,-6.8107
+Region A $N_{Jets} = 8$,3.3055,1.9287,-1.9287
+Region A $N_{Jets} = 9$,0.78619,0.54272,-0.54272
+Region A $N_{Jets} = 10$,0.2106,0.18683,-0.18683
+Region B $N_{Jets} = 6$,27.83,8.7607,-8.7607
+Region B $N_{Jets} = 7$,14.972,8.3647,-8.3647
+Region B $N_{Jets} = 8$,4.2493,2.4699,-2.4699
+Region B $N_{Jets} = 9$,1.0602,0.72828,-0.72828
+Region B $N_{Jets} = 10$,0.33192,0.28603,-0.28603
+Region C $N_{Jets} = 6$,59.877,18.897,-18.897
+Region C $N_{Jets} = 7$,30.907,17.291,-17.291
+Region C $N_{Jets} = 8$,7.5655,4.4253,-4.4253
+Region C $N_{Jets} = 9$,1.671,1.1483,-1.1483
+Region C $N_{Jets} = 10$,0.45964,0.394,-0.394
+Region D $N_{Jets} = 6$,115.31,36.351,-36.351
+Region D $N_{Jets} = 7$,45.204,25.277,-25.277
+Region D $N_{Jets} = 8$,10.483,6.1166,-6.1166
+Region D $N_{Jets} = 9$,2.3418,1.6153,-1.6153
+Region D $N_{Jets} = 10$,0.73324,0.63392,-0.63392
+
+#: Process,$t \bar{t} + X$
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+$N_{Jets}$-ABCD Bins,Number of events [Events/bin],Stat + Syst (1 s.d.) +,Stat + Syst (1 s.d.) -
+Region A $N_{Jets} = 6$,35.394,7.3253,-7.3253
+Region A $N_{Jets} = 7$,19.463,4.0667,-4.0667
+Region A $N_{Jets} = 8$,7.5112,1.6586,-1.6586
+Region A $N_{Jets} = 9$,2.4413,0.64838,-0.64838
+Region A $N_{Jets} = 10$,0.75017,0.18705,-0.18705
+Region B $N_{Jets} = 6$,37.807,7.3929,-7.3929
+Region B $N_{Jets} = 7$,18.522,3.8464,-3.8464
+Region B $N_{Jets} = 8$,7.288,1.5963,-1.5963
+Region B $N_{Jets} = 9$,2.6946,0.59159,-0.59159
+Region B $N_{Jets} = 10$,1.1833,0.31556,-0.31556
+Region C $N_{Jets} = 6$,55.579,10.848,-10.848
+Region C $N_{Jets} = 7$,28.175,5.5777,-5.5777
+Region C $N_{Jets} = 8$,10.52,2.3164,-2.3164
+Region C $N_{Jets} = 9$,3.3764,0.7311,-0.7311
+Region C $N_{Jets} = 10$,1.2625,0.30757,-0.30757
+Region D $N_{Jets} = 6$,67.412,13.423,-13.423
+Region D $N_{Jets} = 7$,31.995,6.5751,-6.5751
+Region D $N_{Jets} = 8$,11.705,2.4483,-2.4483
+Region D $N_{Jets} = 9$,3.6724,0.87833,-0.87833
+Region D $N_{Jets} = 10$,1.4937,0.47742,-0.47742
+
+#: Process,Minor Backgrounds
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+$N_{Jets}$-ABCD Bins,Number of events [Events/bin],Stat + Syst (1 s.d.) +,Stat + Syst (1 s.d.) -
+Region A $N_{Jets} = 6$,43.058,9.8641,-9.8641
+Region A $N_{Jets} = 7$,16.326,3.9086,-3.9086
+Region A $N_{Jets} = 8$,4.0308,1.2226,-1.2226
+Region A $N_{Jets} = 9$,1.1889,1.0195,-1.0195
+Region A $N_{Jets} = 10$,0.12761,0.11452,-0.11452
+Region B $N_{Jets} = 6$,72.84,18.306,-18.306
+Region B $N_{Jets} = 7$,24.611,6.2655,-6.2655
+Region B $N_{Jets} = 8$,6.4799,2.1449,-2.1449
+Region B $N_{Jets} = 9$,1.5136,0.64671,-0.64671
+Region B $N_{Jets} = 10$,0.35925,0.20004,-0.20004
+Region C $N_{Jets} = 6$,78.546,18.139,-18.139
+Region C $N_{Jets} = 7$,28.903,7.6662,-7.6662
+Region C $N_{Jets} = 8$,6.1498,1.4612,-1.4612
+Region C $N_{Jets} = 9$,1.0292,0.35884,-0.35884
+Region C $N_{Jets} = 10$,0.46621,0.2881,-0.2881
+Region D $N_{Jets} = 6$,162.37,37.875,-37.875
+Region D $N_{Jets} = 7$,47.081,12.682,-12.682
+Region D $N_{Jets} = 8$,13.146,4.0029,-4.0029
+Region D $N_{Jets} = 9$,4.4002,1.4042,-1.4042
+Region D $N_{Jets} = 10$,0.82631,0.41008,-0.41008
+
+#: Process,RPV $m_{\tilde{t}} = 400$ GeV
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+$N_{Jets}$-ABCD Bins,Number of events [Events/bin],Stat + Syst (1 s.d.) +,Stat + Syst (1 s.d.) -
+Region A $N_{Jets} = 6$,4.1316,12.118,-12.118
+Region A $N_{Jets} = 7$,3.4595,10.144,-10.144
+Region A $N_{Jets} = 8$,1.8396,5.3889,-5.3889
+Region A $N_{Jets} = 9$,0.64333,1.9005,-1.9005
+Region A $N_{Jets} = 10$,0.17589,0.52255,-0.52255
+Region B $N_{Jets} = 6$,1.592,4.6538,-4.6538
+Region B $N_{Jets} = 7$,1.1816,3.5554,-3.5554
+Region B $N_{Jets} = 8$,0.66884,2.0208,-2.0208
+Region B $N_{Jets} = 9$,0.25493,0.72164,-0.72164
+Region B $N_{Jets} = 10$,0.096556,0.2974,-0.2974
+Region C $N_{Jets} = 6$,3.3288,9.7807,-9.7807
+Region C $N_{Jets} = 7$,2.6071,7.7249,-7.7249
+Region C $N_{Jets} = 8$,1.3092,3.8747,-3.8747
+Region C $N_{Jets} = 9$,0.48821,1.4458,-1.4458
+Region C $N_{Jets} = 10$,0.12322,0.37047,-0.37047
+Region D $N_{Jets} = 6$,1.3016,3.8484,-3.8484
+Region D $N_{Jets} = 7$,0.99625,2.9419,-2.9419
+Region D $N_{Jets} = 8$,0.55779,1.658,-1.658
+Region D $N_{Jets} = 9$,0.17844,0.55885,-0.55885
+Region D $N_{Jets} = 10$,0.062843,0.19964,-0.19964
+
+#: Process,Data
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+$N_{Jets}$-ABCD Bins,Number of events [Events/bin],Poisson errors +,Poisson errors -
+Region A $N_{Jets} = 6$,672.0,26.936,-26.936
+Region A $N_{Jets} = 7$,363.0,20.07,-20.07
+Region A $N_{Jets} = 8$,133.0,12.561,-12.561
+Region A $N_{Jets} = 9$,32.0,6.7158,-6.7158
+Region A $N_{Jets} = 10$,11.0,4.4165,-4.4165
+Region B $N_{Jets} = 6$,1034.0,33.166,-33.166
+Region B $N_{Jets} = 7$,438.0,21.944,-21.944
+Region B $N_{Jets} = 8$,150.0,13.275,-13.275
+Region B $N_{Jets} = 9$,36.0,7.0555,-7.0555
+Region B $N_{Jets} = 10$,17.0,5.2037,-5.2037
+Region C $N_{Jets} = 6$,1787.0,43.281,-43.281
+Region C $N_{Jets} = 7$,715.0,27.752,-27.752
+Region C $N_{Jets} = 8$,246.0,16.706,-16.706
+Region C $N_{Jets} = 9$,58.0,8.6596,-8.6596
+Region C $N_{Jets} = 10$,17.0,5.2037,-5.2037
+Region D $N_{Jets} = 6$,3149.0,57.122,-57.122
+Region D $N_{Jets} = 7$,1176.0,35.303,-35.303
+Region D $N_{Jets} = 8$,367.0,20.175,-20.175
+Region D $N_{Jets} = 9$,91.0,10.574,-10.574
+Region D $N_{Jets} = 10$,25.0,6.0666,-6.0666
+
+#: Process,Total Background
+#: $\sqrt{s}$ [TeV],13
+#: $L_{int}$ [$\mathrm{fb}^{-1}$],138
+$N_{Jets}$-ABCD Bins,Number of events [Events/bin],Stat + Syst (1 s.d.) +,Stat + Syst (1 s.d.) -
+Region A $N_{Jets} = 6$,674.62,25.808,-25.808
+Region A $N_{Jets} = 7$,344.24,19.119,-19.119
+Region A $N_{Jets} = 8$,122.84,10.126,-10.126
+Region A $N_{Jets} = 9$,27.654,4.2284,-4.2284
+Region A $N_{Jets} = 10$,10.962,2.6783,-2.6783
+Region B $N_{Jets} = 6$,1025.7,31.385,-31.385
+Region B $N_{Jets} = 7$,451.8,21.184,-21.184
+Region B $N_{Jets} = 8$,157.49,10.222,-10.222
+Region B $N_{Jets} = 9$,39.278,5.541,-5.541
+Region B $N_{Jets} = 10$,16.764,3.579,-3.579
+Region C $N_{Jets} = 6$,1777.2,41.1,-41.1
+Region C $N_{Jets} = 7$,727.24,31.012,-31.012
+Region C $N_{Jets} = 8$,252.69,13.998,-13.998
+Region C $N_{Jets} = 9$,60.914,6.6401,-6.6401
+Region C $N_{Jets} = 10$,16.735,3.4161,-3.4161
+Region D $N_{Jets} = 6$,3154.1,58.508,-58.508
+Region D $N_{Jets} = 7$,1160.3,38.971,-38.971
+Region D $N_{Jets} = 8$,358.43,19.203,-19.203
+Region D $N_{Jets} = 9$,87.358,8.9786,-8.9786
+Region D $N_{Jets} = 10$,25.076,4.731,-4.731
+

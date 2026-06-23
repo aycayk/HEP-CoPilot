@@ -1,0 +1,168 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t52
+#: name: Efficiency Stop
+#: description: Selection efficiency for supersymmetric top R-hadrons.
+#: data_file: efficiency_stop.yaml
+#: keyword observables: N
+#: keyword phrases: SUSY | Supersymmetry
+$m_{stop}$ (GeV) , {1000} 
+All events , 1 
+Trigger , 0.211 
+$p_{T}$ , 0.211 
+$\eta$ , 0.151 
+$N_{\text{no-L1 pixel hits}}$ , 0.147 
+$f_{\text{valid/all hits}}$ , 0.145 
+$N_{\text{dEdx hits}}$ , 0.144 
+HighPurity , 0.144 
+$\chi^{2} / N_{\text{dof}}$ , 0.144 
+$d_{z}$ , 0.144 
+$d_{xy}$ , 0.144 
+MiniRelIsoAll , 0.139 
+MiniRelTkIso , 0.139 
+E/p , 0.139 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.139 
+$F_{i}$ , 0.137 
+
+$m_{stop}$ (GeV) , {1200} 
+All events , 1 
+Trigger , 0.195 
+$p_{T}$ , 0.195 
+$\eta$ , 0.145 
+$N_{\text{no-L1 pixel hits}}$ , 0.141 
+$f_{\text{valid/all hits}}$ , 0.14 
+$N_{\text{dEdx hits}}$ , 0.139 
+HighPurity , 0.139 
+$\chi^{2} / N_{\text{dof}}$ , 0.139 
+$d_{z}$ , 0.139 
+$d_{xy}$ , 0.139 
+MiniRelIsoAll , 0.134 
+MiniRelTkIso , 0.134 
+E/p , 0.134 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.134 
+$F_{i}$ , 0.132 
+
+$m_{stop}$ (GeV) , {1400} 
+All events , 1 
+Trigger , 0.176 
+$p_{T}$ , 0.176 
+$\eta$ , 0.134 
+$N_{\text{no-L1 pixel hits}}$ , 0.13 
+$f_{\text{valid/all hits}}$ , 0.128 
+$N_{\text{dEdx hits}}$ , 0.128 
+HighPurity , 0.128 
+$\chi^{2} / N_{\text{dof}}$ , 0.128 
+$d_{z}$ , 0.127 
+$d_{xy}$ , 0.127 
+MiniRelIsoAll , 0.123 
+MiniRelTkIso , 0.123 
+E/p , 0.123 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.123 
+$F_{i}$ , 0.122 
+
+$m_{stop}$ (GeV) , {1600} 
+All events , 1 
+Trigger , 0.159 
+$p_{T}$ , 0.159 
+$\eta$ , 0.123 
+$N_{\text{no-L1 pixel hits}}$ , 0.119 
+$f_{\text{valid/all hits}}$ , 0.118 
+$N_{\text{dEdx hits}}$ , 0.118 
+HighPurity , 0.117 
+$\chi^{2} / N_{\text{dof}}$ , 0.117 
+$d_{z}$ , 0.117 
+$d_{xy}$ , 0.117 
+MiniRelIsoAll , 0.114 
+MiniRelTkIso , 0.114 
+E/p , 0.113 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.113 
+$F_{i}$ , 0.113 
+
+$m_{stop}$ (GeV) , {1800} 
+All events , 1 
+Trigger , 0.142 
+$p_{T}$ , 0.142 
+$\eta$ , 0.113 
+$N_{\text{no-L1 pixel hits}}$ , 0.11 
+$f_{\text{valid/all hits}}$ , 0.109 
+$N_{\text{dEdx hits}}$ , 0.109 
+HighPurity , 0.109 
+$\chi^{2} / N_{\text{dof}}$ , 0.109 
+$d_{z}$ , 0.108 
+$d_{xy}$ , 0.108 
+MiniRelIsoAll , 0.105 
+MiniRelTkIso , 0.105 
+E/p , 0.105 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.104 
+$F_{i}$ , 0.104 
+
+$m_{stop}$ (GeV) , {2000} 
+All events , 1 
+Trigger , 0.134 
+$p_{T}$ , 0.134 
+$\eta$ , 0.108 
+$N_{\text{no-L1 pixel hits}}$ , 0.106 
+$f_{\text{valid/all hits}}$ , 0.105 
+$N_{\text{dEdx hits}}$ , 0.104 
+HighPurity , 0.104 
+$\chi^{2} / N_{\text{dof}}$ , 0.104 
+$d_{z}$ , 0.104 
+$d_{xy}$ , 0.104 
+MiniRelIsoAll , 0.101 
+MiniRelTkIso , 0.101 
+E/p , 0.101 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.101 
+$F_{i}$ , 0.100 
+
+$m_{stop}$ (GeV) , {2200} 
+All events , 1 
+Trigger , 0.125 
+$p_{T}$ , 0.125 
+$\eta$ , 0.103 
+$N_{\text{no-L1 pixel hits}}$ , 0.101 
+$f_{\text{valid/all hits}}$ , 0.100 
+$N_{\text{dEdx hits}}$ , 0.100 
+HighPurity , 0.100 
+$\chi^{2} / N_{\text{dof}}$ , 0.100 
+$d_{z}$ , 0.099 
+$d_{xy}$ , 0.099 
+MiniRelIsoAll , 0.097 
+MiniRelTkIso , 0.097 
+E/p , 0.097 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.097 
+$F_{i}$ , 0.096 
+
+$m_{stop}$ (GeV) , {2400} 
+All events , 1 
+Trigger , 0.123 
+$p_{T}$ , 0.123 
+$\eta$ , 0.104 
+$N_{\text{no-L1 pixel hits}}$ , 0.102 
+$f_{\text{valid/all hits}}$ , 0.101 
+$N_{\text{dEdx hits}}$ , 0.100 
+HighPurity , 0.100 
+$\chi^{2} / N_{\text{dof}}$ , 0.100 
+$d_{z}$ , 0.100 
+$d_{xy}$ , 0.100 
+MiniRelIsoAll , 0.098 
+MiniRelTkIso , 0.098 
+E/p , 0.097 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.097 
+$F_{i}$ , 0.097 
+
+$m_{stop}$ (GeV) , {2600} 
+All events , 1 
+Trigger , 0.119 
+$p_{T}$ , 0.119 
+$\eta$ , 0.104 
+$N_{\text{no-L1 pixel hits}}$ , 0.101 
+$f_{\text{valid/all hits}}$ , 0.101 
+$N_{\text{dEdx hits}}$ , 0.101 
+HighPurity , 0.100 
+$\chi^{2} / N_{\text{dof}}$ , 0.100 
+$d_{z}$ , 0.100 
+$d_{xy}$ , 0.100 
+MiniRelIsoAll , 0.098 
+MiniRelTkIso , 0.098 
+E/p , 0.098 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.098 
+$F_{i}$ , 0.097 
+

@@ -1,124 +1,32 @@
-# HEP-CoPilot Configuration
+# HEP-CoPilot public prototype settings.
 
-# Database Settings
 database:
-  host: "localhost"
-  port: 5432
-  database: "hep_copilot"
-  user: "postgres"
-  password: ""  # Set in .env or here
-  pool_size: 10
-  max_overflow: 20
+  host: localhost
+  port: 5433
+  name: hep_copilot
+  user: postgres
+  password: ""
 
-# Embedding Model (Local, Free)
+llm:
+  backend: ollama
+  base_url: http://localhost:11434
+  model: llama3.2
+
 embeddings:
-  model_name: "allenai-specter"  # Optimized for scientific papers
+  model_name: allenai-specter
   dimension: 768
-  batch_size: 32
-  cache_dir: ".embedding_cache"
 
-# Vector Search Settings
-vector_search:
+retrieval:
+  strategy: hybrid_vector_fulltext_fuzzy
   top_k: 5
-  similarity_threshold: 0.7
-  index_type: "ivfflat"  # or "hnsw"
-  lists: 100  # for IVFFlat
 
-# Full-Text Search Settings
-fulltext_search:
-  top_k: 10
-  language: "english"
-  weights:
-    A: 1.0  # title
-    B: 0.8  # abstract
-    C: 0.6  # section headers
-    D: 0.4  # body text
+data:
+  manifest: config/papers_manifest.yaml
+  hepdata_root: data/hepdata
 
-# Agent Settings
-agents:
-  mission_control:
-    confidence_threshold: 0.7
-    max_retries: 2
-  
-  text_agent:
-    max_context_length: 2000
-    chunk_overlap: 200
-  
-  table_agent:
-    max_rows_display: 50
-    cell_explanation_threshold: 0.8
-  
-  figure_agent:
-    data_point_precision: 3
-    include_uncertainties: true
-  
-  equation_agent:
-    max_equations_per_query: 10
-    show_derivations: false
-  
-  synthesis_agent:
-    max_sources: 5
-    citation_style: "brief"
-  
-  control_agent:
-    quality_threshold: 0.75
-    max_iterations: 2
+outputs:
+  directory: outputs
+  commit_generated_outputs: false
 
-# Few-Shot Learning
-few_shot:
-  examples_per_query: 3
-  similarity_threshold: 0.75
-  cache_enabled: true
-  cache_ttl: 3600  # seconds
-
-# Data Processing
-data_processing:
-  max_workers: 4
-  batch_size: 10
-  save_intermediate: true
-  intermediate_dir: "data/intermediate"
-
-# Logging
 logging:
-  level: "INFO"
-  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
-  file: "logs/hep_copilot.log"
-  elasticsearch:
-    enabled: false
-    host: "localhost"
-    port: 9200
-    index: "hep-copilot-logs"
-
-# API Settings
-api:
-  host: "0.0.0.0"
-  port: 8501
-  debug: true
-  cors_enabled: true
-
-# Paper Processing Rules
-paper_processing:
-  skip_sections:
-    - "Acknowledgments"
-    - "References"
-  
-  extract_references: true
-  extract_citations: true
-  
-  table_min_rows: 2
-  table_min_cols: 2
-  
-  figure_extract_data: true
-  figure_ocr_enabled: false  # Set true if you have OCR library
-  
-  equation_inline: true
-  equation_display: true
-  
-  cross_reference_depth: 2  # How deep to follow references
-
-# Performance
-performance:
-  cache_embeddings: true
-  cache_sql_results: false
-  parallel_processing: true
-  max_concurrent_requests: 10
+  level: INFO

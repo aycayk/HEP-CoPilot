@@ -1,0 +1,38 @@
+#: table_doi: 10.17182/hepdata.153947.v2/t7
+#: name: Figure 7a
+#: description: The 95% CL limits on the dark-sector top quark partner mass $m_{T}$ for different hidden glueball masses $m_{0}$ in the fraternal twin Higgs model.
+#: data_file: figure_7a.yaml
+$m_{0}$ [GeV],expected limits on $m_{T}$ [GeV]
+15.0,228.0
+16.0,242.5
+17.0,257.5
+18.0,273.0
+19.0,292.0
+20.0,304.5
+21.0,315.0
+22.0,327.5
+23.0,337.0
+24.0,337.5
+25.0,344.5
+26.0,308.5
+26.0,301.0
+25.0,229.5
+24.0,177.5
+
+$m_{0}$ [GeV],observed limits on $m_{T}$ [GeV]
+15.0,229.0
+16.0,244.5
+17.0,260.5
+18.0,276.0
+19.0,295.0
+20.0,308.5
+21.0,318.5
+22.0,331.0
+23.0,342.5
+24.0,342.0
+25.0,349.0
+26.0,336.5
+26.0,294.0
+25.0,227.5
+24.0,176.0
+

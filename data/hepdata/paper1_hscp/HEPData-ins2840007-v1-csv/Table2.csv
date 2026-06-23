@@ -1,0 +1,60 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t14
+#: name: Table 2
+#: description: Cumulative selection efficiency for the data and for two signal hypotheses.
+#: data_file: table_2.yaml
+#: keyword observables: 
+#: keyword phrases: GLUINO | STAU
+Selection criteria , Data 
+All events ,    1  
+Trigger ,  0.15  
+$p_{\text{T}} > 55$ GeV ,  0.11  
+$|\eta| < 1$ ,  0.059  
+# of valid pixel hits in L2-L4 $\ge 2$  ,  0.056  
+Fraction of valid hits  $> 0.8$  ,  0.052  
+# of dedx measurements $\ge 10$ ,  0.052  
+High purity track ,  0.052  
+Track $\chi^2$/dof $< 5$  ,  0.052  
+$d_{\text{z}} < 0.1$ cm  ,  0.052  
+$d_{xy} < 0.02$ cm ,  0.048  
+$I^{\text{rel}}_{\text{PF}} < 0.02 $ ,  0.014  
+$I_{\text{trk}}  < 15$ GeV ,  0.014  
+$E/p < 0.3$ ,  0.014  
+$ \sigma_{p_{\text{T}}}/p_{\text{T}}^{2} < 0.0008$ ,  0.014  
+$F^{\text{Pixels}}_{i} > 0.3$ ,  0.011  
+
+Selection criteria , Gluino R-hadron (1.8 TeV) 
+All events ,   1  
+Trigger , 0.11  
+$p_{\text{T}} > 55$ GeV , 0.11  
+$|\eta| < 1$ , 0.074  
+# of valid pixel hits in L2-L4 $\ge 2$  , 0.071  
+Fraction of valid hits  $> 0.8$  , 0.069  
+# of dedx measurements $\ge 10$ , 0.069  
+High purity track , 0.069  
+Track $\chi^2$/dof $< 5$  , 0.069  
+$d_{\text{z}} < 0.1$ cm  , 0.069  
+$d_{xy} < 0.02$ cm , 0.069  
+$I^{\text{rel}}_{\text{PF}} < 0.02 $ , 0.065  
+$I_{\text{trk}}  < 15$ GeV , 0.065  
+$E/p < 0.3$ , 0.064  
+$ \sigma_{p_{\text{T}}}/p_{\text{T}}^{2} < 0.0008$ , 0.064  
+$F^{\text{Pixels}}_{i} > 0.3$ , 0.064  
+
+Selection criteria , Pair-prod. supersymmetric tau (557 GeV) 
+All events ,   1  
+Trigger , 0.86  
+$p_{\text{T}} > 55$ GeV , 0.86  
+$|\eta| < 1$ , 0.64  
+# of valid pixel hits in L2-L4 $\ge 2$  , 0.62  
+Fraction of valid hits  $> 0.8$  , 0.62  
+# of dedx measurements $\ge 10$ , 0.62  
+High purity track , 0.62  
+Track $\chi^2$/dof $< 5$  , 0.62  
+$d_{\text{z}} < 0.1$ cm  , 0.62  
+$d_{xy} < 0.02$ cm , 0.62  
+$I^{\text{rel}}_{\text{PF}} < 0.02 $ , 0.61  
+$I_{\text{trk}}  < 15$ GeV , 0.61  
+$E/p < 0.3$ , 0.61  
+$ \sigma_{p_{\text{T}}}/p_{\text{T}}^{2} < 0.0008$ , 0.61  
+$F^{\text{Pixels}}_{i} > 0.3$ , 0.60  
+

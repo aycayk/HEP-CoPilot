@@ -1,0 +1,78 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t39
+#: name: Appendix Figure 17 right
+#: description: Cross section limits for $\tilde{\tau}$ production within the GMSB SPS7 model obtained with the mass  method.
+#: data_file: appendix_figure_17_right.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],Observed cross section upper limits (pb) for Mass method for GMSB  SPS7 supersymmetric tau models.
+0.308,0.0010657
+0.432,0.00019216
+0.557,0.00014627
+0.651,0.00015715
+0.745,8.1835e-05
+0.871,8.3673e-05
+1.029,6.011e-05
+1.029,n/a
+1.029,n/a
+1.029,n/a
+0.871,n/a
+0.745,n/a
+0.651,n/a
+0.557,n/a
+0.432,n/a
+0.308,n/a
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],Median expected cross section upper limits (pb) for Mass method for GMSB  SPS7 supersymmetric tau models.
+0.308,0.0010191
+0.432,0.00022619
+0.557,0.00013387
+0.651,0.00010592
+0.745,8.107e-05
+0.871,7.0182e-05
+1.029,6.3395e-05
+1.029,n/a
+1.029,n/a
+1.029,n/a
+0.871,n/a
+0.745,n/a
+0.651,n/a
+0.557,n/a
+0.432,n/a
+0.308,n/a
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Mass method for GMSB  SPS7 supersymmetric tau models.
+0.308,0.0014567
+0.432,0.0003237
+0.557,0.00019318
+0.651,0.00015246
+0.745,0.00011613
+0.871,0.00010021
+1.029,7.9737e-05
+1.029,7.9737e-05
+1.029,5.9491e-05
+1.029,5.9491e-05
+0.871,6.2706e-05
+0.745,6.5143e-05
+0.651,8.0795e-05
+0.557,9.8605e-05
+0.432,0.0001617
+0.308,0.00074663
+
+$\mathrm{mass}_{\tilde{\tau}}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Mass method for GMSB  SPS7 supersymmetric tau models.
+0.308,0.0020396
+0.432,0.00044898
+0.557,0.0002726
+0.651,0.00021861
+0.745,0.000171
+0.871,0.00014439
+1.029,0.00012126
+1.029,0.00012126
+1.029,5.9515e-05
+1.029,5.9515e-05
+0.871,5.9732e-05
+0.745,5.853e-05
+0.651,7.8783e-05
+0.557,8.3037e-05
+0.432,0.0001271
+0.308,0.00059424
+

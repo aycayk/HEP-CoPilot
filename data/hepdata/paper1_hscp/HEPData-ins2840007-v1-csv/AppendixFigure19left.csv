@@ -1,0 +1,70 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t42
+#: name: Appendix Figure 19 left
+#: description: Cross section limits for DY-produced $\tau'$ with $abs(Q) = 2e$ with the ionization method.
+#: data_file: appendix_figure_19_left.yaml
+#: keyword observables: C | L | S
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{\tau'}$ [TeV],Observed cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$.
+0.8,0.0001203
+1.0,0.0001132
+1.4,0.0001146
+1.8,0.00012767
+2.2,0.00014783
+2.6,0.00020107
+2.6,n/a
+2.6,n/a
+2.6,n/a
+2.2,n/a
+1.8,n/a
+1.4,n/a
+1.0,n/a
+0.8,n/a
+
+$\mathrm{mass}_{\tau'}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$.
+0.8,0.00018581
+1.0,0.00018073
+1.4,0.00018393
+1.8,0.00019684
+2.2,0.00022551
+2.6,0.000322
+2.6,0.000322
+2.6,0.00014866
+2.6,0.00014866
+2.2,0.00010396
+1.8,9.1354e-05
+1.4,8.2047e-05
+1.0,8.3221e-05
+0.8,8.4862e-05
+
+$\mathrm{mass}_{\tau'}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$.
+0.8,0.00012976
+1.0,0.00013046
+1.4,0.00012992
+1.8,0.0001408
+2.2,0.00016325
+2.6,0.0002296
+2.6,0.0002296
+2.6,0.00015334
+2.6,0.00015334
+2.2,0.00010997
+1.8,9.4975e-05
+1.4,9.0696e-05
+1.0,8.6569e-05
+0.8,8.9226e-05
+
+$\mathrm{mass}_{\tau'}$ [TeV],Median expected cross section upper limits (pb) for Ionization method for $|Q| = 2e$ $\tau'$.
+0.8,9.7343e-05
+1.0,9.3095e-05
+1.4,9.7255e-05
+1.8,0.0001038
+2.2,0.00011568
+2.6,0.00017005
+2.6,n/a
+2.6,n/a
+2.6,n/a
+2.2,n/a
+1.8,n/a
+1.4,n/a
+1.0,n/a
+0.8,n/a
+

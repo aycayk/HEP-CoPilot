@@ -1,0 +1,50 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t5
+#: name: Figure 4 left
+#: description: The $G_{\text{i}}^{\text{Strips}}$ distribution in the FAIL region for events passing the event selection and with $p_{\mathrm{T}} > 200$ GeV.
+#: data_file: figure_4_left.yaml
+#: keyword observables: N
+#: keyword phrases: SUSY | Supersymmetry
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of data events
+0.025,0.0,0.05,219240.0
+0.07500000000000001,0.05,0.1,20514.0
+0.125,0.1,0.15,3530.0
+0.175,0.15,0.2,867.0
+0.225,0.2,0.25,235.0
+0.275,0.25,0.3,81.0
+0.32499999999999996,0.3,0.35,17.0
+0.375,0.35,0.4,10.0
+0.7,0.4,1.0,2.0
+
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of background events
+0.025,0.0,0.05,219230.0
+0.07500000000000001,0.05,0.1,20506.0
+0.125,0.1,0.15,3548.9
+0.175,0.15,0.2,881.86
+0.225,0.2,0.25,233.11
+0.275,0.25,0.3,76.274
+0.32499999999999996,0.3,0.35,17.14
+0.375,0.35,0.4,8.5701
+0.7,0.4,1.0,2.5718
+
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of signal_gluino1800 events
+0.025,0.0,0.05,0.058146
+0.07500000000000001,0.05,0.1,0.064881
+0.125,0.1,0.15,0.11436
+0.175,0.15,0.2,0.14862
+0.225,0.2,0.25,0.22497
+0.275,0.25,0.3,0.18108
+0.32499999999999996,0.3,0.35,0.24455
+0.375,0.35,0.4,0.222
+0.7,0.4,1.0,1.1726
+
+$G_{i}^{\mathrm{Strips}}$ [a.u.],$G_{i}^{\mathrm{Strips}}$ [a.u.] LOW,$G_{i}^{\mathrm{Strips}}$ [a.u.] HIGH,Number of signal_stau558 events
+0.025,0.0,0.05,2.6607
+0.07500000000000001,0.05,0.1,1.4271
+0.125,0.1,0.15,1.1271
+0.175,0.15,0.2,0.90152
+0.225,0.2,0.25,0.79637
+0.275,0.25,0.3,0.72915
+0.32499999999999996,0.3,0.35,0.63816
+0.375,0.35,0.4,0.53712
+0.7,0.4,1.0,1.5575
+

@@ -1,0 +1,150 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t53
+#: name: Efficiency PairProdStau
+#: description: Selection efficiency for pair-produced supersymmetric $\tau$.
+#: data_file: efficiency_pairprodstau.yaml
+#: keyword observables: N
+#: keyword phrases: SUSY | Supersymmetry
+$m_{ppStau}$ (GeV) , {308} 
+All events , 1.0 
+Trigger , 0.898 
+$p_{T}$ , 0.897 
+$\eta$ , 0.58 
+$N_{\text{no-L1 pixel hits}}$ , 0.567 
+$f_{\text{valid/all hits}}$ , 0.562 
+$N_{\text{dEdx hits}}$ , 0.561 
+HighPurity , 0.56 
+$\chi^{2} / N_{\text{dof}}$ , 0.56 
+$d_{z}$ , 0.56 
+$d_{xy}$ , 0.56 
+MiniRelIsoAll , 0.554 
+MiniRelTkIso , 0.553 
+E/p , 0.553 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.553 
+$F_{i}$ , 0.529 
+
+$m_{ppStau}$ (GeV) , {432} 
+All events , 1.0 
+Trigger , 0.884 
+$p_{T}$ , 0.884 
+$\eta$ , 0.616 
+$N_{\text{no-L1 pixel hits}}$ , 0.603 
+$f_{\text{valid/all hits}}$ , 0.599 
+$N_{\text{dEdx hits}}$ , 0.598 
+HighPurity , 0.597 
+$\chi^{2} / N_{\text{dof}}$ , 0.597 
+$d_{z}$ , 0.597 
+$d_{xy}$ , 0.597 
+MiniRelIsoAll , 0.591 
+MiniRelTkIso , 0.591 
+E/p , 0.591 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.591 
+$F_{i}$ , 0.572 
+
+$m_{ppStau}$ (GeV) , {557} 
+All events , 1.0 
+Trigger , 0.863 
+$p_{T}$ , 0.863 
+$\eta$ , 0.637 
+$N_{\text{no-L1 pixel hits}}$ , 0.624 
+$f_{\text{valid/all hits}}$ , 0.62 
+$N_{\text{dEdx hits}}$ , 0.619 
+HighPurity , 0.619 
+$\chi^{2} / N_{\text{dof}}$ , 0.619 
+$d_{z}$ , 0.619 
+$d_{xy}$ , 0.619 
+MiniRelIsoAll , 0.614 
+MiniRelTkIso , 0.614 
+E/p , 0.614 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.614 
+$F_{i}$ , 0.599 
+
+$m_{ppStau}$ (GeV) , {651} 
+All events , 1.0 
+Trigger , 0.845 
+$p_{T}$ , 0.845 
+$\eta$ , 0.649 
+$N_{\text{no-L1 pixel hits}}$ , 0.636 
+$f_{\text{valid/all hits}}$ , 0.633 
+$N_{\text{dEdx hits}}$ , 0.632 
+HighPurity , 0.632 
+$\chi^{2} / N_{\text{dof}}$ , 0.632 
+$d_{z}$ , 0.632 
+$d_{xy}$ , 0.632 
+MiniRelIsoAll , 0.627 
+MiniRelTkIso , 0.626 
+E/p , 0.626 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.626 
+$F_{i}$ , 0.615 
+
+$m_{ppStau}$ (GeV) , {745} 
+All events , 1.0 
+Trigger , 0.822 
+$p_{T}$ , 0.822 
+$\eta$ , 0.649 
+$N_{\text{no-L1 pixel hits}}$ , 0.637 
+$f_{\text{valid/all hits}}$ , 0.633 
+$N_{\text{dEdx hits}}$ , 0.633 
+HighPurity , 0.632 
+$\chi^{2} / N_{\text{dof}}$ , 0.632 
+$d_{z}$ , 0.632 
+$d_{xy}$ , 0.632 
+MiniRelIsoAll , 0.628 
+MiniRelTkIso , 0.628 
+E/p , 0.627 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.627 
+$F_{i}$ , 0.618 
+
+$m_{ppStau}$ (GeV) , {871} 
+All events , 1.0 
+Trigger , 0.795 
+$p_{T}$ , 0.795 
+$\eta$ , 0.647 
+$N_{\text{no-L1 pixel hits}}$ , 0.636 
+$f_{\text{valid/all hits}}$ , 0.633 
+$N_{\text{dEdx hits}}$ , 0.632 
+HighPurity , 0.632 
+$\chi^{2} / N_{\text{dof}}$ , 0.632 
+$d_{z}$ , 0.632 
+$d_{xy}$ , 0.632 
+MiniRelIsoAll , 0.627 
+MiniRelTkIso , 0.627 
+E/p , 0.627 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.627 
+$F_{i}$ , 0.62 
+
+$m_{ppStau}$ (GeV) , {1029} 
+All events , 1.0 
+Trigger , 0.749 
+$p_{T}$ , 0.749 
+$\eta$ , 0.629 
+$N_{\text{no-L1 pixel hits}}$ , 0.618 
+$f_{\text{valid/all hits}}$ , 0.616 
+$N_{\text{dEdx hits}}$ , 0.615 
+HighPurity , 0.615 
+$\chi^{2} / N_{\text{dof}}$ , 0.615 
+$d_{z}$ , 0.615 
+$d_{xy}$ , 0.615 
+MiniRelIsoAll , 0.611 
+MiniRelTkIso , 0.611 
+E/p , 0.611 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.611 
+$F_{i}$ , 0.606 
+
+$m_{ppStau}$ (GeV) , {1218} 
+All events , 1.0 
+Trigger , 0.703 
+$p_{T}$ , 0.703 
+$\eta$ , 0.606 
+$N_{\text{no-L1 pixel hits}}$ , 0.596 
+$f_{\text{valid/all hits}}$ , 0.594 
+$N_{\text{dEdx hits}}$ , 0.593 
+HighPurity , 0.593 
+$\chi^{2} / N_{\text{dof}}$ , 0.593 
+$d_{z}$ , 0.593 
+$d_{xy}$ , 0.593 
+MiniRelIsoAll , 0.59 
+MiniRelTkIso , 0.589 
+E/p , 0.589 
+$\sigma_{p_{T}} / p_{T}^{2}$ , 0.589 
+$F_{i}$ , 0.586 
+

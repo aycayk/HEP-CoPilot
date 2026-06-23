@@ -1,0 +1,62 @@
+#: table_doi: 10.17182/hepdata.153850.v1/t45
+#: name: Appendix Figure 20 right
+#: description: Cross section limits for the production of $Z'$ boson decaying into a pair of $\tau'$ fermions of charge $2e$ (with a branching fraction equal to 1 and a fixed $\tau'$ mass of 600 GeV), obtained with the mass method.
+#: data_file: appendix_figure_20_right.yaml
+#: keyword observables: 
+#: keyword phrases: SUSY | Supersymmetry
+$\mathrm{mass}_{Z'}$ [TeV],Observed cross section upper limits (pb) for Mass method for $|Q| = 2e$ $\tau'$ (mass fixed at 600 GeV) produced via a $Z'$.
+3.0,4.3113e-05
+4.0,4.5572e-05
+5.0,4.7203e-05
+6.0,5.0489e-05
+7.0,5.3013e-05
+7.0,n/a
+7.0,n/a
+7.0,n/a
+6.0,n/a
+5.0,n/a
+4.0,n/a
+3.0,n/a
+
+$\mathrm{mass}_{Z'}$ [TeV],Median expected cross section upper limits (pb) for Mass method for $|Q| = 2e$ $\tau'$ (mass fixed at 600 GeV) produced via a $Z'$.
+3.0,4.3916e-05
+4.0,4.4917e-05
+5.0,4.6915e-05
+6.0,4.9883e-05
+7.0,5.287e-05
+7.0,n/a
+7.0,n/a
+7.0,n/a
+6.0,n/a
+5.0,n/a
+4.0,n/a
+3.0,n/a
+
+$\mathrm{mass}_{Z'}$ [TeV],1 $\sigma$ expected cross section upper limits (pb) for Mass method for $|Q| = 2e$ $\tau'$ (mass fixed at 600 GeV) produced via a $Z'$.
+3.0,4.4244e-05
+4.0,4.5457e-05
+5.0,4.7441e-05
+6.0,5.06e-05
+7.0,5.3532e-05
+7.0,5.3532e-05
+7.0,5.2841e-05
+7.0,5.2841e-05
+6.0,4.956e-05
+5.0,4.6212e-05
+4.0,4.4523e-05
+3.0,4.2819e-05
+
+$\mathrm{mass}_{Z'}$ [TeV],2 $\sigma$ expected cross section upper limits (pb) for Mass method for $|Q| = 2e$ $\tau'$ (mass fixed at 600 GeV) produced via a $Z'$.
+3.0,6.4561e-05
+4.0,4.6956e-05
+5.0,4.7626e-05
+6.0,5.0733e-05
+7.0,5.3721e-05
+7.0,5.3721e-05
+7.0,5.166e-05
+7.0,5.166e-05
+6.0,4.8754e-05
+5.0,4.5612e-05
+4.0,4.3913e-05
+3.0,4.2638e-05
+
